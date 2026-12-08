@@ -3,6 +3,7 @@ import {readFile,writeFile,mkdtemp,rm} from 'node:fs/promises';
 import {stripTypeScriptTypes,createRequire} from 'node:module';
 import {pathToFileURL} from 'node:url';
 import {parseHTML} from 'linkedom';
+import {mock} from 'node:test';
 const require=createRequire(import.meta.url),tmp=await mkdtemp(new URL('../.source-test-',import.meta.url));
 try{
  await writeFile(tmp+'/regional-events.mjs',await readFile(new URL('../supabase/functions/obcane-api/regional-events.mjs',import.meta.url),'utf8'));
@@ -40,9 +41,16 @@ try{
  const {clubProfile}=await import(pathToFileURL(tmp+'/club-profiles.mjs'));assert.ok(clubProfile('TŠ Bonifác','').extra.fees.includes('1 490'));assert.ok(clubProfile('SKAUT Rtyně','').extra.contacts.length);
  const originalFetch=globalThis.fetch;
  try{globalThis.fetch=async()=>new Response('<rss><channel><item><title>Skautský ples (21.11.2026)</title><link>https://skaut-rtyne.skauting.cz/2026/ples/</link><pubDate>Sun, 04 Oct 2026 08:00:00 GMT</pubDate><description><![CDATA[<p>Veškeré informace: <a href="https://skaut-rtyne.skauting.cz/ples/">Podrobnosti</a></p>]]></description></item></channel></rss>');
- const scoutRows=await extractExtra(extraSources.find(x=>x.key==='scouts'),{page:async()=>parseHTML('<main><div class="entry-content"><p>Cena vstupenky: 350 Kč.</p></div></main>').document,text,clean,czDate,eventDate:czDate,safeURL:(url,base)=>{const u=new URL(url,base);assert.equal(u.hostname,new URL(base).hostname);return u.href;}});
- assert.equal(scoutRows[0].event,'2026-11-21');assert.equal(scoutRows[0].extra.kind,'event');assert.ok(scoutRows[0].body.some(x=>x.includes('350')));assert.ok(scoutRows[0].published.startsWith('2026-10-04'));
- }finally{globalThis.fetch=originalFetch;}
+ let detailFetches=0;
+ const scoutSource=extraSources.find(x=>x.key==='scouts'),scoutHelpers={page:async()=>{detailFetches++;return parseHTML('<main><div class="entry-content"><p>Cena vstupenky: 350 Kč.</p></div></main>').document;},text,clean,czDate,eventDate:czDate,safeURL:(url,base)=>{const u=new URL(url,base);assert.equal(u.hostname,new URL(base).hostname);return u.href;}};
+ // Keep the document fixture stable and verify the Prague midnight boundary.
+ mock.timers.enable({apis:['Date'],now:new Date('2026-11-21T22:59:59Z')});
+ const scoutRows=await extractExtra(scoutSource,scoutHelpers);
+ assert.equal(scoutRows[0].event,'2026-11-21');assert.equal(scoutRows[0].extra.kind,'event');assert.ok(scoutRows[0].body.some(x=>x.includes('350')));assert.ok(scoutRows[0].published.startsWith('2026-10-04'));assert.equal(detailFetches,1);
+ mock.timers.setTime(Date.parse('2026-11-21T23:00:00Z'));
+ const pastScoutRows=await extractExtra(scoutSource,scoutHelpers);
+ assert.equal(pastScoutRows[0].event,'2026-11-21');assert.ok(pastScoutRows[0].body.some(x=>x.includes('Podrobnosti')));assert.ok(!pastScoutRows[0].body.some(x=>x.includes('350')));assert.equal(detailFetches,1);
+ }finally{mock.timers.reset();globalThis.fetch=originalFetch;}
  assert.equal(canonicalSourceURL('https://www.bonifac.eu/a/?utm_source=rss&id=2'),'https://www.bonifac.eu/a/?id=2');
  const {communityPublished,communitySources}=await import(pathToFileURL(tmp+'/community-sources.mjs'));assert.equal(communitySources.length,14);assert.equal(communityPublished('včera v 9:50',czDate,new Date('2026-11-09T09:00:00Z')),'2026-11-08');
  const savedFetch=globalThis.fetch;
