@@ -230,10 +230,10 @@
           }
         ],
         "content_version": 3,
-        "detail_fetched_at": "2026-12-24T20:18:17.009Z",
+        "detail_fetched_at": "2026-12-25T10:18:17.863Z",
         "service_child_errors": []
       },
-      "last_seen_at": "2026-12-24T20:18:17.009Z"
+      "last_seen_at": "2026-12-25T10:18:17.863Z"
     },
     {
       "id": "2281",
@@ -382,10 +382,10 @@
           }
         ],
         "content_version": 3,
-        "detail_fetched_at": "2026-12-24T20:18:17.009Z",
+        "detail_fetched_at": "2026-12-25T10:18:17.863Z",
         "service_child_errors": []
       },
-      "last_seen_at": "2026-12-24T20:18:17.009Z"
+      "last_seen_at": "2026-12-25T10:18:17.863Z"
     },
     {
       "id": "283",
@@ -786,10 +786,10 @@
           }
         ],
         "content_version": 3,
-        "detail_fetched_at": "2026-12-24T20:18:17.009Z",
+        "detail_fetched_at": "2026-12-25T10:18:17.863Z",
         "service_child_errors": []
       },
-      "last_seen_at": "2026-12-24T20:18:17.009Z"
+      "last_seen_at": "2026-12-25T10:18:17.863Z"
     },
     {
       "id": "282",
@@ -820,10 +820,10 @@
         "detail_error": null,
         "service_links": [],
         "content_version": 3,
-        "detail_fetched_at": "2026-12-24T20:18:17.009Z",
+        "detail_fetched_at": "2026-12-25T10:18:17.863Z",
         "service_child_errors": []
       },
-      "last_seen_at": "2026-12-24T20:18:17.009Z"
+      "last_seen_at": "2026-12-25T10:18:17.863Z"
     },
     {
       "id": "281",
@@ -865,10 +865,10 @@
           }
         ],
         "content_version": 3,
-        "detail_fetched_at": "2026-12-24T20:18:17.009Z",
+        "detail_fetched_at": "2026-12-25T10:18:17.863Z",
         "service_child_errors": []
       },
-      "last_seen_at": "2026-12-24T20:18:17.009Z"
+      "last_seen_at": "2026-12-25T10:18:17.863Z"
     },
     {
       "id": "280",
@@ -1272,15 +1272,15 @@
         "detail_error": null,
         "service_links": [],
         "content_version": 3,
-        "detail_fetched_at": "2026-12-24T20:18:17.009Z",
+        "detail_fetched_at": "2026-12-25T10:18:17.863Z",
         "service_child_errors": [],
         "hours_source_hartmanova": {
           "url": "https://www.doktor-rtyne.cz/nadezda-hartmanova",
           "status": "ok",
-          "checked_at": "2026-12-24T20:17:48.047Z"
+          "checked_at": "2026-12-25T10:17:48.931Z"
         }
       },
-      "last_seen_at": "2026-12-24T20:18:17.009Z"
+      "last_seen_at": "2026-12-25T10:18:17.863Z"
     },
     {
       "id": "279",
@@ -1375,10 +1375,10 @@
         "detail_error": null,
         "service_links": [],
         "content_version": 3,
-        "detail_fetched_at": "2026-12-24T20:18:17.009Z",
+        "detail_fetched_at": "2026-12-25T10:18:17.863Z",
         "service_child_errors": []
       },
-      "last_seen_at": "2026-12-24T20:18:17.009Z"
+      "last_seen_at": "2026-12-25T10:18:17.863Z"
     },
     {
       "id": "278",
@@ -1482,10 +1482,10 @@
           }
         ],
         "content_version": 3,
-        "detail_fetched_at": "2026-12-24T20:18:17.009Z",
+        "detail_fetched_at": "2026-12-25T10:18:17.863Z",
         "service_child_errors": []
       },
-      "last_seen_at": "2026-12-24T20:18:17.009Z"
+      "last_seen_at": "2026-12-25T10:18:17.863Z"
     },
     {
       "id": "277",
@@ -1516,10 +1516,10 @@
         "detail_error": null,
         "service_links": [],
         "content_version": 3,
-        "detail_fetched_at": "2026-12-24T20:18:17.009Z",
+        "detail_fetched_at": "2026-12-25T10:18:17.863Z",
         "service_child_errors": []
       },
-      "last_seen_at": "2026-12-24T20:18:17.009Z"
+      "last_seen_at": "2026-12-25T10:18:17.863Z"
     },
     {
       "id": "276",
@@ -1902,10 +1902,10 @@
           }
         ],
         "content_version": 3,
-        "detail_fetched_at": "2026-12-24T20:18:17.009Z",
+        "detail_fetched_at": "2026-12-25T10:18:17.863Z",
         "service_child_errors": []
       },
-      "last_seen_at": "2026-12-24T20:18:17.009Z"
+      "last_seen_at": "2026-12-25T10:18:17.863Z"
     },
     {
       "id": "4531",
@@ -1972,9 +1972,9 @@
         "detail_error": null,
         "calendar_only": true,
         "venue_confirmed": true,
-        "detail_fetched_at": "2026-12-24T20:17:20.643Z"
+        "detail_fetched_at": "2026-12-25T10:17:22.540Z"
       },
-      "last_seen_at": "2026-12-24T20:17:20.643Z"
+      "last_seen_at": "2026-12-25T10:17:22.540Z"
     },
     {
       "id": "4530",
@@ -2041,9 +2041,9 @@
         "detail_error": null,
         "calendar_only": true,
         "venue_confirmed": true,
-        "detail_fetched_at": "2026-12-24T20:17:20.643Z"
+        "detail_fetched_at": "2026-12-25T10:17:22.540Z"
       },
-      "last_seen_at": "2026-12-24T20:17:20.643Z"
+      "last_seen_at": "2026-12-25T10:17:22.540Z"
     },
     {
       "id": "4529",
@@ -2110,9 +2110,9 @@
         "detail_error": null,
         "calendar_only": true,
         "venue_confirmed": true,
-        "detail_fetched_at": "2026-12-24T20:17:20.643Z"
+        "detail_fetched_at": "2026-12-25T10:17:22.540Z"
       },
-      "last_seen_at": "2026-12-24T20:17:20.643Z"
+      "last_seen_at": "2026-12-25T10:17:22.540Z"
     },
     {
       "id": "4528",
@@ -2179,9 +2179,9 @@
         "detail_error": null,
         "calendar_only": true,
         "venue_confirmed": true,
-        "detail_fetched_at": "2026-12-24T20:17:20.643Z"
+        "detail_fetched_at": "2026-12-25T10:17:22.540Z"
       },
-      "last_seen_at": "2026-12-24T20:17:20.643Z"
+      "last_seen_at": "2026-12-25T10:17:22.540Z"
     },
     {
       "id": "4527",
@@ -2248,9 +2248,9 @@
         "detail_error": null,
         "calendar_only": true,
         "venue_confirmed": true,
-        "detail_fetched_at": "2026-12-24T20:17:20.643Z"
+        "detail_fetched_at": "2026-12-25T10:17:22.540Z"
       },
-      "last_seen_at": "2026-12-24T20:17:20.643Z"
+      "last_seen_at": "2026-12-25T10:17:22.540Z"
     },
     {
       "id": "4526",
@@ -2317,9 +2317,9 @@
         "detail_error": null,
         "calendar_only": true,
         "venue_confirmed": true,
-        "detail_fetched_at": "2026-12-24T20:17:20.643Z"
+        "detail_fetched_at": "2026-12-25T10:17:22.540Z"
       },
-      "last_seen_at": "2026-12-24T20:17:20.643Z"
+      "last_seen_at": "2026-12-25T10:17:22.540Z"
     },
     {
       "id": "4522",
@@ -2386,9 +2386,9 @@
         "detail_error": null,
         "calendar_only": true,
         "venue_confirmed": true,
-        "detail_fetched_at": "2026-12-24T20:17:20.643Z"
+        "detail_fetched_at": "2026-12-25T10:17:22.540Z"
       },
-      "last_seen_at": "2026-12-24T20:17:20.643Z"
+      "last_seen_at": "2026-12-25T10:17:22.540Z"
     },
     {
       "id": "4521",
@@ -2455,9 +2455,9 @@
         "detail_error": null,
         "calendar_only": true,
         "venue_confirmed": true,
-        "detail_fetched_at": "2026-12-24T20:17:20.643Z"
+        "detail_fetched_at": "2026-12-25T10:17:22.540Z"
       },
-      "last_seen_at": "2026-12-24T20:17:20.643Z"
+      "last_seen_at": "2026-12-25T10:17:22.540Z"
     },
     {
       "id": "4518",
@@ -2524,9 +2524,9 @@
         "detail_error": null,
         "calendar_only": true,
         "venue_confirmed": true,
-        "detail_fetched_at": "2026-12-24T20:17:20.643Z"
+        "detail_fetched_at": "2026-12-25T10:17:22.540Z"
       },
-      "last_seen_at": "2026-12-24T20:17:20.643Z"
+      "last_seen_at": "2026-12-25T10:17:22.540Z"
     },
     {
       "id": "4517",
@@ -2593,9 +2593,9 @@
         "detail_error": null,
         "calendar_only": true,
         "venue_confirmed": true,
-        "detail_fetched_at": "2026-12-24T20:17:20.643Z"
+        "detail_fetched_at": "2026-12-25T10:17:22.540Z"
       },
-      "last_seen_at": "2026-12-24T20:17:20.643Z"
+      "last_seen_at": "2026-12-25T10:17:22.540Z"
     },
     {
       "id": "4516",
@@ -2662,9 +2662,9 @@
         "detail_error": null,
         "calendar_only": true,
         "venue_confirmed": true,
-        "detail_fetched_at": "2026-12-24T20:17:20.643Z"
+        "detail_fetched_at": "2026-12-25T10:17:22.540Z"
       },
-      "last_seen_at": "2026-12-24T20:17:20.643Z"
+      "last_seen_at": "2026-12-25T10:17:22.540Z"
     },
     {
       "id": "4515",
@@ -2731,9 +2731,9 @@
         "detail_error": null,
         "calendar_only": true,
         "venue_confirmed": true,
-        "detail_fetched_at": "2026-12-24T20:17:20.643Z"
+        "detail_fetched_at": "2026-12-25T10:17:22.540Z"
       },
-      "last_seen_at": "2026-12-24T20:17:20.643Z"
+      "last_seen_at": "2026-12-25T10:17:22.540Z"
     },
     {
       "id": "4514",
@@ -2800,9 +2800,9 @@
         "detail_error": null,
         "calendar_only": true,
         "venue_confirmed": true,
-        "detail_fetched_at": "2026-12-24T20:17:20.643Z"
+        "detail_fetched_at": "2026-12-25T10:17:22.540Z"
       },
-      "last_seen_at": "2026-12-24T20:17:20.643Z"
+      "last_seen_at": "2026-12-25T10:17:22.540Z"
     },
     {
       "id": "4513",
@@ -2869,9 +2869,9 @@
         "detail_error": null,
         "calendar_only": true,
         "venue_confirmed": true,
-        "detail_fetched_at": "2026-12-24T20:17:20.643Z"
+        "detail_fetched_at": "2026-12-25T10:17:22.540Z"
       },
-      "last_seen_at": "2026-12-24T20:17:20.643Z"
+      "last_seen_at": "2026-12-25T10:17:22.540Z"
     },
     {
       "id": "4510",
@@ -2938,9 +2938,9 @@
         "detail_error": null,
         "calendar_only": true,
         "venue_confirmed": true,
-        "detail_fetched_at": "2026-12-24T20:17:20.643Z"
+        "detail_fetched_at": "2026-12-25T10:17:22.540Z"
       },
-      "last_seen_at": "2026-12-24T20:17:20.643Z"
+      "last_seen_at": "2026-12-25T10:17:22.540Z"
     },
     {
       "id": "4509",
@@ -3007,9 +3007,9 @@
         "detail_error": null,
         "calendar_only": true,
         "venue_confirmed": true,
-        "detail_fetched_at": "2026-12-24T20:17:20.643Z"
+        "detail_fetched_at": "2026-12-25T10:17:22.540Z"
       },
-      "last_seen_at": "2026-12-24T20:17:20.643Z"
+      "last_seen_at": "2026-12-25T10:17:22.540Z"
     },
     {
       "id": "4508",
@@ -3076,9 +3076,9 @@
         "detail_error": null,
         "calendar_only": true,
         "venue_confirmed": true,
-        "detail_fetched_at": "2026-12-24T20:17:20.643Z"
+        "detail_fetched_at": "2026-12-25T10:17:22.540Z"
       },
-      "last_seen_at": "2026-12-24T20:17:20.643Z"
+      "last_seen_at": "2026-12-25T10:17:22.540Z"
     },
     {
       "id": "4507",
@@ -3145,9 +3145,9 @@
         "detail_error": null,
         "calendar_only": true,
         "venue_confirmed": true,
-        "detail_fetched_at": "2026-12-24T20:17:20.643Z"
+        "detail_fetched_at": "2026-12-25T10:17:22.540Z"
       },
-      "last_seen_at": "2026-12-24T20:17:20.643Z"
+      "last_seen_at": "2026-12-25T10:17:22.540Z"
     },
     {
       "id": "4506",
@@ -3214,9 +3214,9 @@
         "detail_error": null,
         "calendar_only": true,
         "venue_confirmed": true,
-        "detail_fetched_at": "2026-12-24T20:17:20.643Z"
+        "detail_fetched_at": "2026-12-25T10:17:22.540Z"
       },
-      "last_seen_at": "2026-12-24T20:17:20.643Z"
+      "last_seen_at": "2026-12-25T10:17:22.540Z"
     },
     {
       "id": "4502",
@@ -3283,9 +3283,9 @@
         "detail_error": null,
         "calendar_only": true,
         "venue_confirmed": true,
-        "detail_fetched_at": "2026-12-24T20:17:20.643Z"
+        "detail_fetched_at": "2026-12-25T10:17:22.540Z"
       },
-      "last_seen_at": "2026-12-24T20:17:20.643Z"
+      "last_seen_at": "2026-12-25T10:17:22.540Z"
     },
     {
       "id": "4501",
@@ -3352,9 +3352,9 @@
         "detail_error": null,
         "calendar_only": true,
         "venue_confirmed": true,
-        "detail_fetched_at": "2026-12-24T20:17:20.643Z"
+        "detail_fetched_at": "2026-12-25T10:17:22.540Z"
       },
-      "last_seen_at": "2026-12-24T20:17:20.643Z"
+      "last_seen_at": "2026-12-25T10:17:22.540Z"
     },
     {
       "id": "4500",
@@ -3421,9 +3421,9 @@
         "detail_error": null,
         "calendar_only": true,
         "venue_confirmed": true,
-        "detail_fetched_at": "2026-12-24T20:17:20.643Z"
+        "detail_fetched_at": "2026-12-25T10:17:22.540Z"
       },
-      "last_seen_at": "2026-12-24T20:17:20.643Z"
+      "last_seen_at": "2026-12-25T10:17:22.540Z"
     },
     {
       "id": "4499",
@@ -3490,9 +3490,9 @@
         "detail_error": null,
         "calendar_only": true,
         "venue_confirmed": true,
-        "detail_fetched_at": "2026-12-24T20:17:20.643Z"
+        "detail_fetched_at": "2026-12-25T10:17:22.540Z"
       },
-      "last_seen_at": "2026-12-24T20:17:20.643Z"
+      "last_seen_at": "2026-12-25T10:17:22.540Z"
     },
     {
       "id": "4498",
@@ -3559,9 +3559,9 @@
         "detail_error": null,
         "calendar_only": true,
         "venue_confirmed": true,
-        "detail_fetched_at": "2026-12-24T20:17:20.643Z"
+        "detail_fetched_at": "2026-12-25T10:17:22.540Z"
       },
-      "last_seen_at": "2026-12-24T20:17:20.643Z"
+      "last_seen_at": "2026-12-25T10:17:22.540Z"
     },
     {
       "id": "4497",
@@ -3628,9 +3628,9 @@
         "detail_error": null,
         "calendar_only": true,
         "venue_confirmed": true,
-        "detail_fetched_at": "2026-12-24T20:17:20.643Z"
+        "detail_fetched_at": "2026-12-25T10:17:22.540Z"
       },
-      "last_seen_at": "2026-12-24T20:17:20.643Z"
+      "last_seen_at": "2026-12-25T10:17:22.540Z"
     },
     {
       "id": "4496",
@@ -3697,9 +3697,9 @@
         "detail_error": null,
         "calendar_only": true,
         "venue_confirmed": true,
-        "detail_fetched_at": "2026-12-24T20:17:20.643Z"
+        "detail_fetched_at": "2026-12-25T10:17:22.540Z"
       },
-      "last_seen_at": "2026-12-24T20:17:20.643Z"
+      "last_seen_at": "2026-12-25T10:17:22.540Z"
     },
     {
       "id": "4495",
@@ -3766,9 +3766,9 @@
         "detail_error": null,
         "calendar_only": true,
         "venue_confirmed": true,
-        "detail_fetched_at": "2026-12-24T20:17:20.643Z"
+        "detail_fetched_at": "2026-12-25T10:17:22.540Z"
       },
-      "last_seen_at": "2026-12-24T20:17:20.643Z"
+      "last_seen_at": "2026-12-25T10:17:22.540Z"
     },
     {
       "id": "4494",
@@ -3835,9 +3835,9 @@
         "detail_error": null,
         "calendar_only": true,
         "venue_confirmed": true,
-        "detail_fetched_at": "2026-12-24T20:17:20.643Z"
+        "detail_fetched_at": "2026-12-25T10:17:22.540Z"
       },
-      "last_seen_at": "2026-12-24T20:17:20.643Z"
+      "last_seen_at": "2026-12-25T10:17:22.540Z"
     },
     {
       "id": "4493",
@@ -3899,9 +3899,9 @@
         "detail_error": null,
         "calendar_only": true,
         "venue_confirmed": true,
-        "detail_fetched_at": "2026-12-24T20:17:20.643Z"
+        "detail_fetched_at": "2026-12-25T10:17:22.540Z"
       },
-      "last_seen_at": "2026-12-24T20:17:20.643Z"
+      "last_seen_at": "2026-12-25T10:17:22.540Z"
     },
     {
       "id": "4491",
@@ -3968,9 +3968,9 @@
         "detail_error": null,
         "calendar_only": true,
         "venue_confirmed": true,
-        "detail_fetched_at": "2026-12-24T20:17:20.643Z"
+        "detail_fetched_at": "2026-12-25T10:17:22.540Z"
       },
-      "last_seen_at": "2026-12-24T20:17:20.643Z"
+      "last_seen_at": "2026-12-25T10:17:22.540Z"
     },
     {
       "id": "4490",
@@ -4037,9 +4037,9 @@
         "detail_error": null,
         "calendar_only": true,
         "venue_confirmed": true,
-        "detail_fetched_at": "2026-12-24T20:17:20.643Z"
+        "detail_fetched_at": "2026-12-25T10:17:22.540Z"
       },
-      "last_seen_at": "2026-12-24T20:17:20.643Z"
+      "last_seen_at": "2026-12-25T10:17:22.540Z"
     },
     {
       "id": "4489",
@@ -4101,9 +4101,9 @@
         "detail_error": null,
         "calendar_only": true,
         "venue_confirmed": true,
-        "detail_fetched_at": "2026-12-24T20:17:20.643Z"
+        "detail_fetched_at": "2026-12-25T10:17:22.540Z"
       },
-      "last_seen_at": "2026-12-24T20:17:20.643Z"
+      "last_seen_at": "2026-12-25T10:17:22.540Z"
     },
     {
       "id": "4276",
@@ -4148,9 +4148,9 @@
         "in_latest": true,
         "source_name": "TJ Baník – fotbal",
         "detail_error": null,
-        "detail_fetched_at": "2026-12-24T20:17:16.503Z"
+        "detail_fetched_at": "2026-12-25T10:17:17.431Z"
       },
-      "last_seen_at": "2026-12-24T20:17:16.503Z"
+      "last_seen_at": "2026-12-25T10:17:17.431Z"
     },
     {
       "id": "4275",
@@ -4204,9 +4204,9 @@
         "in_latest": true,
         "source_name": "TJ Baník – fotbal",
         "detail_error": null,
-        "detail_fetched_at": "2026-12-24T20:17:16.503Z"
+        "detail_fetched_at": "2026-12-25T10:17:17.431Z"
       },
-      "last_seen_at": "2026-12-24T20:17:16.503Z"
+      "last_seen_at": "2026-12-25T10:17:17.431Z"
     },
     {
       "id": "4274",
@@ -4255,9 +4255,9 @@
         "in_latest": true,
         "source_name": "TJ Baník – fotbal",
         "detail_error": null,
-        "detail_fetched_at": "2026-12-24T20:17:16.503Z"
+        "detail_fetched_at": "2026-12-25T10:17:17.431Z"
       },
-      "last_seen_at": "2026-12-24T20:17:16.503Z"
+      "last_seen_at": "2026-12-25T10:17:17.431Z"
     },
     {
       "id": "275",
@@ -4299,9 +4299,9 @@
           }
         ],
         "directory_source": "https://www.rtyne.cz/spolky-a-sdruzeni",
-        "detail_fetched_at": "2026-12-24T20:17:14.373Z"
+        "detail_fetched_at": "2026-12-25T10:17:15.627Z"
       },
-      "last_seen_at": "2026-12-24T20:17:14.373Z"
+      "last_seen_at": "2026-12-25T10:17:15.627Z"
     },
     {
       "id": "274",
@@ -4348,9 +4348,9 @@
           }
         ],
         "directory_source": "https://www.rtyne.cz/spolky-a-sdruzeni",
-        "detail_fetched_at": "2026-12-24T20:17:14.373Z"
+        "detail_fetched_at": "2026-12-25T10:17:15.627Z"
       },
-      "last_seen_at": "2026-12-24T20:17:14.373Z"
+      "last_seen_at": "2026-12-25T10:17:15.627Z"
     },
     {
       "id": "273",
@@ -4393,9 +4393,9 @@
           }
         ],
         "directory_source": "https://www.rtyne.cz/spolky-a-sdruzeni",
-        "detail_fetched_at": "2026-12-24T20:17:14.373Z"
+        "detail_fetched_at": "2026-12-25T10:17:15.627Z"
       },
-      "last_seen_at": "2026-12-24T20:17:14.373Z"
+      "last_seen_at": "2026-12-25T10:17:15.627Z"
     },
     {
       "id": "272",
@@ -4437,9 +4437,9 @@
           }
         ],
         "directory_source": "https://www.rtyne.cz/spolky-a-sdruzeni",
-        "detail_fetched_at": "2026-12-24T20:17:14.373Z"
+        "detail_fetched_at": "2026-12-25T10:17:15.627Z"
       },
-      "last_seen_at": "2026-12-24T20:17:14.373Z"
+      "last_seen_at": "2026-12-25T10:17:15.627Z"
     },
     {
       "id": "271",
@@ -4482,9 +4482,9 @@
           }
         ],
         "directory_source": "https://www.rtyne.cz/spolky-a-sdruzeni",
-        "detail_fetched_at": "2026-12-24T20:17:14.373Z"
+        "detail_fetched_at": "2026-12-25T10:17:15.627Z"
       },
-      "last_seen_at": "2026-12-24T20:17:14.373Z"
+      "last_seen_at": "2026-12-25T10:17:15.627Z"
     },
     {
       "id": "270",
@@ -4523,9 +4523,9 @@
           }
         ],
         "directory_source": "https://www.rtyne.cz/spolky-a-sdruzeni",
-        "detail_fetched_at": "2026-12-24T20:17:14.373Z"
+        "detail_fetched_at": "2026-12-25T10:17:15.627Z"
       },
-      "last_seen_at": "2026-12-24T20:17:14.373Z"
+      "last_seen_at": "2026-12-25T10:17:15.627Z"
     },
     {
       "id": "269",
@@ -4567,9 +4567,9 @@
           }
         ],
         "directory_source": "https://www.rtyne.cz/spolky-a-sdruzeni",
-        "detail_fetched_at": "2026-12-24T20:17:14.373Z"
+        "detail_fetched_at": "2026-12-25T10:17:15.627Z"
       },
-      "last_seen_at": "2026-12-24T20:17:14.373Z"
+      "last_seen_at": "2026-12-25T10:17:15.627Z"
     },
     {
       "id": "268",
@@ -4607,9 +4607,9 @@
           }
         ],
         "directory_source": "https://www.rtyne.cz/spolky-a-sdruzeni",
-        "detail_fetched_at": "2026-12-24T20:17:14.373Z"
+        "detail_fetched_at": "2026-12-25T10:17:15.627Z"
       },
-      "last_seen_at": "2026-12-24T20:17:14.373Z"
+      "last_seen_at": "2026-12-25T10:17:15.627Z"
     },
     {
       "id": "267",
@@ -4648,9 +4648,9 @@
           }
         ],
         "directory_source": "https://www.rtyne.cz/spolky-a-sdruzeni",
-        "detail_fetched_at": "2026-12-24T20:17:14.373Z"
+        "detail_fetched_at": "2026-12-25T10:17:15.627Z"
       },
-      "last_seen_at": "2026-12-24T20:17:14.373Z"
+      "last_seen_at": "2026-12-25T10:17:15.627Z"
     },
     {
       "id": "266",
@@ -4692,9 +4692,9 @@
           }
         ],
         "directory_source": "https://www.rtyne.cz/spolky-a-sdruzeni",
-        "detail_fetched_at": "2026-12-24T20:17:14.373Z"
+        "detail_fetched_at": "2026-12-25T10:17:15.627Z"
       },
-      "last_seen_at": "2026-12-24T20:17:14.373Z"
+      "last_seen_at": "2026-12-25T10:17:15.627Z"
     },
     {
       "id": "265",
@@ -4768,9 +4768,9 @@
           }
         ],
         "directory_source": "https://www.rtyne.cz/spolky-a-sdruzeni",
-        "detail_fetched_at": "2026-12-24T20:17:14.373Z"
+        "detail_fetched_at": "2026-12-25T10:17:15.627Z"
       },
-      "last_seen_at": "2026-12-24T20:17:14.373Z"
+      "last_seen_at": "2026-12-25T10:17:15.627Z"
     },
     {
       "id": "264",
@@ -4813,9 +4813,9 @@
           }
         ],
         "directory_source": "https://www.rtyne.cz/spolky-a-sdruzeni",
-        "detail_fetched_at": "2026-12-24T20:17:14.373Z"
+        "detail_fetched_at": "2026-12-25T10:17:15.627Z"
       },
-      "last_seen_at": "2026-12-24T20:17:14.373Z"
+      "last_seen_at": "2026-12-25T10:17:15.627Z"
     },
     {
       "id": "263",
@@ -4853,9 +4853,9 @@
           }
         ],
         "directory_source": "https://www.rtyne.cz/spolky-a-sdruzeni",
-        "detail_fetched_at": "2026-12-24T20:17:14.373Z"
+        "detail_fetched_at": "2026-12-25T10:17:15.627Z"
       },
-      "last_seen_at": "2026-12-24T20:17:14.373Z"
+      "last_seen_at": "2026-12-25T10:17:15.627Z"
     },
     {
       "id": "262",
@@ -4896,9 +4896,9 @@
           }
         ],
         "directory_source": "https://www.rtyne.cz/spolky-a-sdruzeni",
-        "detail_fetched_at": "2026-12-24T20:17:14.373Z"
+        "detail_fetched_at": "2026-12-25T10:17:15.627Z"
       },
-      "last_seen_at": "2026-12-24T20:17:14.373Z"
+      "last_seen_at": "2026-12-25T10:17:15.627Z"
     },
     {
       "id": "4961",
@@ -5008,113 +5008,60 @@
         "in_latest": true,
         "source_name": "Hrad Vízmburk",
         "detail_error": null,
-        "detail_fetched_at": "2026-12-24T20:17:12.704Z"
+        "detail_fetched_at": "2026-12-25T10:17:13.749Z"
       },
-      "last_seen_at": "2026-12-24T20:17:12.704Z"
+      "last_seen_at": "2026-12-25T10:17:13.749Z"
     },
     {
-      "id": "705",
-      "source_key": "koletovka",
-      "external_url": "https://koletovka.cz/#akce-koletovka-hraje-vanocni-koledy-2026-12-24",
-      "title": "Koletovka hraje vánoční koledy",
-      "category": "Spolky a sport",
-      "event_date": "2026-12-24",
+      "id": "41908",
+      "source_key": "preschool_menu",
+      "external_url": "https://www.msrtyne.cz/corexdeay/uploads/2026/12/21.12.-25.12.2026.doc",
+      "title": "Jídelníček MŠ 21. 12. – 25. 12. 2026",
+      "category": "Jídelníček MŠ",
+      "event_date": null,
       "published_at": null,
-      "summary": "Nádvoří Na Rychtě, Rtyně v Podkrkonoší (od 22:00)",
+      "summary": "Přesnídávky, obědy a svačiny přímo z týdenního jídelníčku MŠ, včetně uvedených alergenů.",
       "payload": {
-        "body": [
-          "Nádvoří Na Rychtě, Rtyně v Podkrkonoší (od 22:00)"
-        ],
+        "body": [],
         "days": [],
-        "kind": "event",
-        "time": "22:00",
-        "club_key": "koletovka",
-        "location": "Nádvoří Na Rychtě, Rtyně v Podkrkonoší (od 22:00)",
-        "club_name": "Koletova hornická hudba",
+        "kind": "preschool_menu",
+        "week_end": "2026-12-25",
         "detail_ok": true,
         "in_latest": true,
-        "source_name": "Koletova hornická hudba",
+        "menu_note": "Změna jídelníčku a alergenů vyhrazena.\nDěti mají během celého dne zajištěn pitný režim - slazený, neslazený nápoj, mléko\n\n\nPřejeme klidné, pohodové prožití vánočních svátků, dětem bohatého ježíška a co nejvíce zdravíčka a štěstíčka do Nového roku. \n\nzaměstnanci kuchyně",
+        "week_start": "2026-12-21",
+        "source_name": "Jídelníček MŠ",
         "detail_error": null,
-        "calendar_only": true,
-        "event_sources": [
+        "preschool_days": [
           {
-            "url": "https://koletovka.cz/",
-            "title": "Kalendář Koletovy hornické hudby"
+            "date": "2026-12-21",
+            "text": "přesnídávka:  chléb s máslem, vařené vejce sypané pažitkou, mléko\n                                                 A1-pšenice, A7\n                            oběd:            pol. zeleninový vývar s nudlemi A1-pšenice, A7, A9\n                                                 vepřová játra dušená na cibulce, rýže, jablko, neslazený nápoj \n                                                 A1-pšenice,  A7\n                          svačina:         ovocný perník, jablko, čaj s citronem,  \n                                                 A1-pšenice, A3, A7",
+            "weekday": "Pondělí"
+          },
+          {
+            "date": "2026-12-22",
+            "text": "přesnídávka:   chléb, šunková pomazánka, kapie, okurka, čaj s citronem\n                                                 A1-pšenice, A7\n                            oběd:            pol. kuřecí vývar s těstovinou A1-pšenice, A7, A9\n                                                 krupicová (špaldová) kaše s čokoládou, jablko,  šťáva \n                                                 A1-pšenice,  A7\n                          svačina:         chléb s máslem, mrkev, okurka, ovocný čaj  \n                                                 A1-pšenice, A3, A7",
+            "weekday": "Úterý"
+          },
+          {
+            "date": "2026-12-23",
+            "text": "přesnídávka:    \n                        oběd:                       Z A V Ř E N O \n                                                 \n                       svačina:",
+            "weekday": "Středa"
+          },
+          {
+            "date": "2026-12-24",
+            "text": "přesnídávka: \n                        oběd:              \n                                                         S V Á T E K  \n                       svačina:",
+            "weekday": "Čtvrtek"
+          },
+          {
+            "date": "2026-12-25",
+            "text": "přesnídávka:\n                       oběd:                        S V Á T E K  \n                                                \n                         svačina:          \n                        ------------------------------------------------------------------------------------------\n                                              \n                \n\nZměna jídelníčku a alergenů vyhrazena.\nDěti mají během celého dne zajištěn pitný režim - slazený, neslazený nápoj, mléko\n\n\nPřejeme klidné, pohodové prožití vánočních svátků, dětem bohatého ježíška a co nejvíce zdravíčka a štěstíčka do Nového roku. \n\nzaměstnanci kuchyně",
+            "weekday": "Pátek"
           }
         ],
-        "detail_fetched_at": "2026-12-24T20:17:12.548Z"
+        "detail_fetched_at": "2026-12-25T10:17:12.908Z"
       },
-      "last_seen_at": "2026-12-24T20:17:12.548Z"
-    },
-    {
-      "id": "19266",
-      "source_key": "sms_areal",
-      "external_url": "https://www.smsticket.cz/vstupenky/79162-festival-koletova-rtyne-2027-prirodni-areal-rtyne-v-podkrkonosi-factorial-orchestra",
-      "title": "Festival Koletova Rtyně 2027",
-      "category": "Akce",
-      "event_date": "2027-05-22",
-      "published_at": null,
-      "summary": "Přírodní areál, Rtyně v Podkrkonoší · 11:00",
-      "payload": {
-        "body": [
-          "Přírodní areál, Rtyně v Podkrkonoší",
-          "Už 61. ročník hudebního festivalu, který je plný dobré muziky, občerstvení a zábavy pro celou rodinu.Pořádá Město Rtyně v Podkrkonoší ve spolupráci s týmem dobrovolníků včetně Koletovy hornické hudby.Těšit se můžete na Promenádní koncerty orchestrů ZUŠ na nádvoří Rychty, v Amfiteátru pak na koncerty místních orchestrů a orchestrů hostujících z celé České republiky i na tradiční společný monstrkoncert. Přehlídka skvělých kapel s různým žánrovým zaměřením bude probíhat celý den, předpokládaný konec festivalu je ve 23h."
-        ],
-        "days": [],
-        "kind": "event",
-        "time": "11:00",
-        "location": "Přírodní areál, Rtyně v Podkrkonoší",
-        "cancelled": false,
-        "detail_ok": true,
-        "in_latest": true,
-        "ticket_url": "https://www.smsticket.cz/vstupenky/79162-festival-koletova-rtyne-2027-prirodni-areal-rtyne-v-podkrkonosi-factorial-orchestra",
-        "source_name": "SMS ticket – Přírodní areál",
-        "detail_error": null,
-        "calendar_only": true,
-        "event_sources": [
-          {
-            "url": "https://www.smsticket.cz/vstupenky/79162-festival-koletova-rtyne-2027-prirodni-areal-rtyne-v-podkrkonosi-factorial-orchestra",
-            "title": "Vstupenky na SMS ticketu"
-          }
-        ],
-        "detail_fetched_at": "2026-12-24T20:17:11.928Z"
-      },
-      "last_seen_at": "2026-12-24T20:17:11.928Z"
-    },
-    {
-      "id": "1666",
-      "source_key": "sms_areal",
-      "external_url": "https://www.smsticket.cz/vstupenky/77130-queenie-walda-gang-a-kabat-revival-prirodni-areal-rtyne-v-podkrkonosi-queenie",
-      "title": "QUEENIE, WALDA GANG a KABÁT(revival)",
-      "category": "Akce",
-      "event_date": "2027-07-16",
-      "published_at": null,
-      "summary": "Přírodní areál, Rtyně v Podkrkonoší · 16:00",
-      "payload": {
-        "body": [
-          "Přírodní areál, Rtyně v Podkrkonoší",
-          "WELCOME BACK, QUEENIE! A K TOMU WALDA GANG!Čeká nás večer plný energie, legendárních hitů a pořádné koncertní atmosféry!Po pár letech se k nám vrací Queenie – jedna z nejlepších tribute kapel legendárních Queen. Připravte se na ikonické skladby Freddieho Mercuryho a jeho kapely, strhující show a hudební zážitek, který vás pohltí od prvních tónů až po poslední potlesk.A to rozhodně není všechno! Druhou hlavní hvězdou večera bude Walda Gang, který přiveze svou nezaměnitelnou energii, pořádnou dávku rocku a hity, které vás nenechají stát v klidu!O rozjezd celého večera se postará předkapela Kábát"
-        ],
-        "days": [],
-        "kind": "event",
-        "time": "16:00",
-        "location": "Přírodní areál, Rtyně v Podkrkonoší",
-        "cancelled": false,
-        "detail_ok": true,
-        "in_latest": true,
-        "ticket_url": "https://www.smsticket.cz/vstupenky/77130-queenie-walda-gang-a-kabat-revival-prirodni-areal-rtyne-v-podkrkonosi-queenie",
-        "source_name": "SMS ticket – Přírodní areál",
-        "detail_error": null,
-        "calendar_only": true,
-        "event_sources": [
-          {
-            "url": "https://www.smsticket.cz/vstupenky/77130-queenie-walda-gang-a-kabat-revival-prirodni-areal-rtyne-v-podkrkonosi-queenie",
-            "title": "Vstupenky na SMS ticketu"
-          }
-        ],
-        "detail_fetched_at": "2026-12-24T20:17:11.928Z"
-      },
-      "last_seen_at": "2026-12-24T20:17:11.928Z"
+      "last_seen_at": "2026-12-25T10:17:12.908Z"
     },
     {
       "id": "44414",
@@ -5149,9 +5096,9 @@
         "attachments": [],
         "source_name": "Městská knihovna",
         "detail_error": null,
-        "detail_fetched_at": "2026-12-24T20:17:11.802Z"
+        "detail_fetched_at": "2026-12-25T10:17:12.793Z"
       },
-      "last_seen_at": "2026-12-24T20:17:11.802Z"
+      "last_seen_at": "2026-12-25T10:17:12.793Z"
     },
     {
       "id": "33213",
@@ -5181,9 +5128,9 @@
         "attachments": [],
         "source_name": "Městská knihovna",
         "detail_error": null,
-        "detail_fetched_at": "2026-12-24T20:17:11.802Z"
+        "detail_fetched_at": "2026-12-25T10:17:12.793Z"
       },
-      "last_seen_at": "2026-12-24T20:17:11.802Z"
+      "last_seen_at": "2026-12-25T10:17:12.793Z"
     },
     {
       "id": "30706",
@@ -5218,9 +5165,9 @@
         "attachments": [],
         "source_name": "Městská knihovna",
         "detail_error": null,
-        "detail_fetched_at": "2026-12-24T20:17:11.802Z"
+        "detail_fetched_at": "2026-12-25T10:17:12.793Z"
       },
-      "last_seen_at": "2026-12-24T20:17:11.802Z"
+      "last_seen_at": "2026-12-25T10:17:12.793Z"
     },
     {
       "id": "30705",
@@ -5255,9 +5202,9 @@
         "attachments": [],
         "source_name": "Městská knihovna",
         "detail_error": null,
-        "detail_fetched_at": "2026-12-24T20:17:11.802Z"
+        "detail_fetched_at": "2026-12-25T10:17:12.793Z"
       },
-      "last_seen_at": "2026-12-24T20:17:11.802Z"
+      "last_seen_at": "2026-12-25T10:17:12.793Z"
     },
     {
       "id": "26116",
@@ -5292,9 +5239,9 @@
         "attachments": [],
         "source_name": "Městská knihovna",
         "detail_error": null,
-        "detail_fetched_at": "2026-12-24T20:17:11.802Z"
+        "detail_fetched_at": "2026-12-25T10:17:12.793Z"
       },
-      "last_seen_at": "2026-12-24T20:17:11.802Z"
+      "last_seen_at": "2026-12-25T10:17:12.793Z"
     },
     {
       "id": "13002",
@@ -5329,9 +5276,9 @@
         "attachments": [],
         "source_name": "Městská knihovna",
         "detail_error": null,
-        "detail_fetched_at": "2026-12-24T20:17:11.802Z"
+        "detail_fetched_at": "2026-12-25T10:17:12.793Z"
       },
-      "last_seen_at": "2026-12-24T20:17:11.802Z"
+      "last_seen_at": "2026-12-25T10:17:12.793Z"
     },
     {
       "id": "5434",
@@ -5366,9 +5313,9 @@
         "attachments": [],
         "source_name": "Městská knihovna",
         "detail_error": null,
-        "detail_fetched_at": "2026-12-24T20:17:11.802Z"
+        "detail_fetched_at": "2026-12-25T10:17:12.793Z"
       },
-      "last_seen_at": "2026-12-24T20:17:11.802Z"
+      "last_seen_at": "2026-12-25T10:17:12.793Z"
     },
     {
       "id": "247",
@@ -5403,9 +5350,9 @@
         "attachments": [],
         "source_name": "Městská knihovna",
         "detail_error": null,
-        "detail_fetched_at": "2026-12-24T20:17:11.802Z"
+        "detail_fetched_at": "2026-12-25T10:17:12.793Z"
       },
-      "last_seen_at": "2026-12-24T20:17:11.802Z"
+      "last_seen_at": "2026-12-25T10:17:12.793Z"
     },
     {
       "id": "246",
@@ -5440,9 +5387,9 @@
         "attachments": [],
         "source_name": "Městská knihovna",
         "detail_error": null,
-        "detail_fetched_at": "2026-12-24T20:17:11.802Z"
+        "detail_fetched_at": "2026-12-25T10:17:12.793Z"
       },
-      "last_seen_at": "2026-12-24T20:17:11.802Z"
+      "last_seen_at": "2026-12-25T10:17:12.793Z"
     },
     {
       "id": "245",
@@ -5477,9 +5424,9 @@
         "attachments": [],
         "source_name": "Městská knihovna",
         "detail_error": null,
-        "detail_fetched_at": "2026-12-24T20:17:11.802Z"
+        "detail_fetched_at": "2026-12-25T10:17:12.793Z"
       },
-      "last_seen_at": "2026-12-24T20:17:11.802Z"
+      "last_seen_at": "2026-12-25T10:17:12.793Z"
     },
     {
       "id": "244",
@@ -5514,9 +5461,9 @@
         "attachments": [],
         "source_name": "Městská knihovna",
         "detail_error": null,
-        "detail_fetched_at": "2026-12-24T20:17:11.802Z"
+        "detail_fetched_at": "2026-12-25T10:17:12.793Z"
       },
-      "last_seen_at": "2026-12-24T20:17:11.802Z"
+      "last_seen_at": "2026-12-25T10:17:12.793Z"
     },
     {
       "id": "243",
@@ -5551,9 +5498,9 @@
         "attachments": [],
         "source_name": "Městská knihovna",
         "detail_error": null,
-        "detail_fetched_at": "2026-12-24T20:17:11.802Z"
+        "detail_fetched_at": "2026-12-25T10:17:12.793Z"
       },
-      "last_seen_at": "2026-12-24T20:17:11.802Z"
+      "last_seen_at": "2026-12-25T10:17:12.793Z"
     },
     {
       "id": "242",
@@ -5588,9 +5535,9 @@
         "attachments": [],
         "source_name": "Městská knihovna",
         "detail_error": null,
-        "detail_fetched_at": "2026-12-24T20:17:11.802Z"
+        "detail_fetched_at": "2026-12-25T10:17:12.793Z"
       },
-      "last_seen_at": "2026-12-24T20:17:11.802Z"
+      "last_seen_at": "2026-12-25T10:17:12.793Z"
     },
     {
       "id": "241",
@@ -5625,9 +5572,9 @@
         "attachments": [],
         "source_name": "Městská knihovna",
         "detail_error": null,
-        "detail_fetched_at": "2026-12-24T20:17:11.802Z"
+        "detail_fetched_at": "2026-12-25T10:17:12.793Z"
       },
-      "last_seen_at": "2026-12-24T20:17:11.802Z"
+      "last_seen_at": "2026-12-25T10:17:12.793Z"
     },
     {
       "id": "240",
@@ -5662,9 +5609,9 @@
         "attachments": [],
         "source_name": "Městská knihovna",
         "detail_error": null,
-        "detail_fetched_at": "2026-12-24T20:17:11.802Z"
+        "detail_fetched_at": "2026-12-25T10:17:12.793Z"
       },
-      "last_seen_at": "2026-12-24T20:17:11.802Z"
+      "last_seen_at": "2026-12-25T10:17:12.793Z"
     },
     {
       "id": "228",
@@ -5782,9 +5729,149 @@
         "source_name": "Muzeum a infocentrum",
         "detail_error": null,
         "content_version": 2,
-        "detail_fetched_at": "2026-12-24T20:17:11.759Z"
+        "detail_fetched_at": "2026-12-25T10:17:12.680Z"
       },
-      "last_seen_at": "2026-12-24T20:17:11.759Z"
+      "last_seen_at": "2026-12-25T10:17:12.680Z"
+    },
+    {
+      "id": "19266",
+      "source_key": "sms_areal",
+      "external_url": "https://www.smsticket.cz/vstupenky/79162-festival-koletova-rtyne-2027-prirodni-areal-rtyne-v-podkrkonosi-factorial-orchestra",
+      "title": "Festival Koletova Rtyně 2027",
+      "category": "Akce",
+      "event_date": "2027-05-22",
+      "published_at": null,
+      "summary": "Přírodní areál, Rtyně v Podkrkonoší · 11:00",
+      "payload": {
+        "body": [
+          "Přírodní areál, Rtyně v Podkrkonoší",
+          "Už 61. ročník hudebního festivalu, který je plný dobré muziky, občerstvení a zábavy pro celou rodinu.Pořádá Město Rtyně v Podkrkonoší ve spolupráci s týmem dobrovolníků včetně Koletovy hornické hudby.Těšit se můžete na Promenádní koncerty orchestrů ZUŠ na nádvoří Rychty, v Amfiteátru pak na koncerty místních orchestrů a orchestrů hostujících z celé České republiky i na tradiční společný monstrkoncert. Přehlídka skvělých kapel s různým žánrovým zaměřením bude probíhat celý den, předpokládaný konec festivalu je ve 23h."
+        ],
+        "days": [],
+        "kind": "event",
+        "time": "11:00",
+        "location": "Přírodní areál, Rtyně v Podkrkonoší",
+        "cancelled": false,
+        "detail_ok": true,
+        "in_latest": true,
+        "ticket_url": "https://www.smsticket.cz/vstupenky/79162-festival-koletova-rtyne-2027-prirodni-areal-rtyne-v-podkrkonosi-factorial-orchestra",
+        "source_name": "SMS ticket – Přírodní areál",
+        "detail_error": null,
+        "calendar_only": true,
+        "event_sources": [
+          {
+            "url": "https://www.smsticket.cz/vstupenky/79162-festival-koletova-rtyne-2027-prirodni-areal-rtyne-v-podkrkonosi-factorial-orchestra",
+            "title": "Vstupenky na SMS ticketu"
+          }
+        ],
+        "detail_fetched_at": "2026-12-25T10:17:12.527Z"
+      },
+      "last_seen_at": "2026-12-25T10:17:12.527Z"
+    },
+    {
+      "id": "1666",
+      "source_key": "sms_areal",
+      "external_url": "https://www.smsticket.cz/vstupenky/77130-queenie-walda-gang-a-kabat-revival-prirodni-areal-rtyne-v-podkrkonosi-queenie",
+      "title": "QUEENIE, WALDA GANG a KABÁT(revival)",
+      "category": "Akce",
+      "event_date": "2027-07-16",
+      "published_at": null,
+      "summary": "Přírodní areál, Rtyně v Podkrkonoší · 16:00",
+      "payload": {
+        "body": [
+          "Přírodní areál, Rtyně v Podkrkonoší",
+          "WELCOME BACK, QUEENIE! A K TOMU WALDA GANG!Čeká nás večer plný energie, legendárních hitů a pořádné koncertní atmosféry!Po pár letech se k nám vrací Queenie – jedna z nejlepších tribute kapel legendárních Queen. Připravte se na ikonické skladby Freddieho Mercuryho a jeho kapely, strhující show a hudební zážitek, který vás pohltí od prvních tónů až po poslední potlesk.A to rozhodně není všechno! Druhou hlavní hvězdou večera bude Walda Gang, který přiveze svou nezaměnitelnou energii, pořádnou dávku rocku a hity, které vás nenechají stát v klidu!O rozjezd celého večera se postará předkapela Kábát"
+        ],
+        "days": [],
+        "kind": "event",
+        "time": "16:00",
+        "location": "Přírodní areál, Rtyně v Podkrkonoší",
+        "cancelled": false,
+        "detail_ok": true,
+        "in_latest": true,
+        "ticket_url": "https://www.smsticket.cz/vstupenky/77130-queenie-walda-gang-a-kabat-revival-prirodni-areal-rtyne-v-podkrkonosi-queenie",
+        "source_name": "SMS ticket – Přírodní areál",
+        "detail_error": null,
+        "calendar_only": true,
+        "event_sources": [
+          {
+            "url": "https://www.smsticket.cz/vstupenky/77130-queenie-walda-gang-a-kabat-revival-prirodni-areal-rtyne-v-podkrkonosi-queenie",
+            "title": "Vstupenky na SMS ticketu"
+          }
+        ],
+        "detail_fetched_at": "2026-12-25T10:17:12.527Z"
+      },
+      "last_seen_at": "2026-12-25T10:17:12.527Z"
+    },
+    {
+      "id": "19304",
+      "source_key": "sms_orlovna",
+      "external_url": "https://www.smsticket.cz/vstupenky/79163-hudebni-ples-2027-sportovni-hala-orlovna-rtyne-v-podkrkonosi",
+      "title": "Hudební ples 2027",
+      "category": "Akce",
+      "event_date": "2027-02-20",
+      "published_at": null,
+      "summary": "Sportovní hala Orlovna, Rtyně v Podkrkonoší · 19:30",
+      "payload": {
+        "body": [
+          "Sportovní hala Orlovna, Rtyně v Podkrkonoší",
+          "Když ples pořádají muzikanti, je to vždy večer plný skvělé hudby, tance a dobré nálady.Těšit se můžete na předtančení, tombolu, fotokoutek, půlnoční překvapení, výborné gastro a samozřejmě kapelu - celým večerem nás bude provázet kapela Koplahoband."
+        ],
+        "days": [],
+        "kind": "event",
+        "time": "19:30",
+        "location": "Sportovní hala Orlovna, Rtyně v Podkrkonoší",
+        "cancelled": false,
+        "detail_ok": true,
+        "in_latest": true,
+        "ticket_url": "https://www.smsticket.cz/vstupenky/79163-hudebni-ples-2027-sportovni-hala-orlovna-rtyne-v-podkrkonosi",
+        "source_name": "SMS ticket – Orlovna",
+        "detail_error": null,
+        "calendar_only": true,
+        "event_sources": [
+          {
+            "url": "https://www.smsticket.cz/vstupenky/79163-hudebni-ples-2027-sportovni-hala-orlovna-rtyne-v-podkrkonosi",
+            "title": "Vstupenky na SMS ticketu"
+          }
+        ],
+        "detail_fetched_at": "2026-12-25T10:17:12.486Z"
+      },
+      "last_seen_at": "2026-12-25T10:17:12.486Z"
+    },
+    {
+      "id": "11356",
+      "source_key": "sms_orlovna",
+      "external_url": "https://www.smsticket.cz/vstupenky/78819-tanecne-tradicni-ples-sportovni-hala-orlovna-rtyne-v-podkrkonosi",
+      "title": "Tanečně Tradiční ples",
+      "category": "Akce",
+      "event_date": "2027-01-16",
+      "published_at": null,
+      "summary": "Sportovní hala Orlovna, Rtyně v Podkrkonoší · 19:30",
+      "payload": {
+        "body": [
+          "Sportovní hala Orlovna, Rtyně v Podkrkonoší",
+          "Srdečně Vás všechny zveme na 4. Tanečně Tradiční ples, který se koná 16. 1. 2027 v Orlovně ve Rtyni v Podkrkonoší.Harmonogram: 19:00 Otevření sálu 19:30 Zahájeni plesu a předtančení skupiny Ballare 19:45 - 22:15 SKUPINA HF BAND 20:30 Předtančení 22:30 - 23:00 Taneční lekce 23:15 - 2:00 SKUPINA KOALA PARTY BAND 23.30 Překvapení plesu 24:00 Losování o hodnotnou hlavní cenu plesu a vydávání tomboly 2:00 Ukončení plesuProdej vstupenek od 1. 12. 2026: 1, POUZE ONLINE WWW.SMSTICKET.CZ za 280kč 2, Na místě pak za 350kč"
+        ],
+        "days": [],
+        "kind": "event",
+        "time": "19:30",
+        "location": "Sportovní hala Orlovna, Rtyně v Podkrkonoší",
+        "cancelled": false,
+        "detail_ok": true,
+        "in_latest": true,
+        "ticket_url": "https://www.smsticket.cz/vstupenky/78819-tanecne-tradicni-ples-sportovni-hala-orlovna-rtyne-v-podkrkonosi",
+        "source_name": "SMS ticket – Orlovna",
+        "detail_error": null,
+        "calendar_only": true,
+        "event_sources": [
+          {
+            "url": "https://www.smsticket.cz/vstupenky/78819-tanecne-tradicni-ples-sportovni-hala-orlovna-rtyne-v-podkrkonosi",
+            "title": "Vstupenky na SMS ticketu"
+          }
+        ],
+        "detail_fetched_at": "2026-12-25T10:17:12.486Z"
+      },
+      "last_seen_at": "2026-12-25T10:17:12.486Z"
     },
     {
       "id": "30697",
@@ -5824,9 +5911,9 @@
           }
         ],
         "source_listing": "https://www.kjh.cz/cs/akce/index",
-        "detail_fetched_at": "2026-12-24T20:17:11.616Z"
+        "detail_fetched_at": "2026-12-25T10:17:12.332Z"
       },
-      "last_seen_at": "2026-12-24T20:17:11.616Z"
+      "last_seen_at": "2026-12-25T10:17:12.332Z"
     },
     {
       "id": "30452",
@@ -5866,9 +5953,9 @@
           }
         ],
         "source_listing": "https://www.kjh.cz/cs/akce/index",
-        "detail_fetched_at": "2026-12-24T20:17:11.616Z"
+        "detail_fetched_at": "2026-12-25T10:17:12.332Z"
       },
-      "last_seen_at": "2026-12-24T20:17:11.616Z"
+      "last_seen_at": "2026-12-25T10:17:12.332Z"
     },
     {
       "id": "24938",
@@ -5908,9 +5995,9 @@
           }
         ],
         "source_listing": "https://www.kjh.cz/cs/akce/index",
-        "detail_fetched_at": "2026-12-24T20:17:11.616Z"
+        "detail_fetched_at": "2026-12-25T10:17:12.332Z"
       },
-      "last_seen_at": "2026-12-24T20:17:11.616Z"
+      "last_seen_at": "2026-12-25T10:17:12.332Z"
     },
     {
       "id": "17279",
@@ -5950,9 +6037,9 @@
           }
         ],
         "source_listing": "https://www.kjh.cz/cs/akce/index",
-        "detail_fetched_at": "2026-12-24T20:17:11.616Z"
+        "detail_fetched_at": "2026-12-25T10:17:12.332Z"
       },
-      "last_seen_at": "2026-12-24T20:17:11.616Z"
+      "last_seen_at": "2026-12-25T10:17:12.332Z"
     },
     {
       "id": "14248",
@@ -5992,9 +6079,9 @@
           }
         ],
         "source_listing": "https://www.kjh.cz/cs/akce/index",
-        "detail_fetched_at": "2026-12-24T20:17:11.616Z"
+        "detail_fetched_at": "2026-12-25T10:17:12.332Z"
       },
-      "last_seen_at": "2026-12-24T20:17:11.616Z"
+      "last_seen_at": "2026-12-25T10:17:12.332Z"
     },
     {
       "id": "14247",
@@ -6034,9 +6121,9 @@
           }
         ],
         "source_listing": "https://www.kjh.cz/cs/akce/index",
-        "detail_fetched_at": "2026-12-24T20:17:11.616Z"
+        "detail_fetched_at": "2026-12-25T10:17:12.332Z"
       },
-      "last_seen_at": "2026-12-24T20:17:11.616Z"
+      "last_seen_at": "2026-12-25T10:17:12.332Z"
     },
     {
       "id": "14246",
@@ -6076,130 +6163,9 @@
           }
         ],
         "source_listing": "https://www.kjh.cz/cs/akce/index",
-        "detail_fetched_at": "2026-12-24T20:17:11.616Z"
+        "detail_fetched_at": "2026-12-25T10:17:12.332Z"
       },
-      "last_seen_at": "2026-12-24T20:17:11.616Z"
-    },
-    {
-      "id": "19304",
-      "source_key": "sms_orlovna",
-      "external_url": "https://www.smsticket.cz/vstupenky/79163-hudebni-ples-2027-sportovni-hala-orlovna-rtyne-v-podkrkonosi",
-      "title": "Hudební ples 2027",
-      "category": "Akce",
-      "event_date": "2027-02-20",
-      "published_at": null,
-      "summary": "Sportovní hala Orlovna, Rtyně v Podkrkonoší · 19:30",
-      "payload": {
-        "body": [
-          "Sportovní hala Orlovna, Rtyně v Podkrkonoší",
-          "Když ples pořádají muzikanti, je to vždy večer plný skvělé hudby, tance a dobré nálady.Těšit se můžete na předtančení, tombolu, fotokoutek, půlnoční překvapení, výborné gastro a samozřejmě kapelu - celým večerem nás bude provázet kapela Koplahoband."
-        ],
-        "days": [],
-        "kind": "event",
-        "time": "19:30",
-        "location": "Sportovní hala Orlovna, Rtyně v Podkrkonoší",
-        "cancelled": false,
-        "detail_ok": true,
-        "in_latest": true,
-        "ticket_url": "https://www.smsticket.cz/vstupenky/79163-hudebni-ples-2027-sportovni-hala-orlovna-rtyne-v-podkrkonosi",
-        "source_name": "SMS ticket – Orlovna",
-        "detail_error": null,
-        "calendar_only": true,
-        "event_sources": [
-          {
-            "url": "https://www.smsticket.cz/vstupenky/79163-hudebni-ples-2027-sportovni-hala-orlovna-rtyne-v-podkrkonosi",
-            "title": "Vstupenky na SMS ticketu"
-          }
-        ],
-        "detail_fetched_at": "2026-12-24T20:17:11.584Z"
-      },
-      "last_seen_at": "2026-12-24T20:17:11.584Z"
-    },
-    {
-      "id": "11356",
-      "source_key": "sms_orlovna",
-      "external_url": "https://www.smsticket.cz/vstupenky/78819-tanecne-tradicni-ples-sportovni-hala-orlovna-rtyne-v-podkrkonosi",
-      "title": "Tanečně Tradiční ples",
-      "category": "Akce",
-      "event_date": "2027-01-16",
-      "published_at": null,
-      "summary": "Sportovní hala Orlovna, Rtyně v Podkrkonoší · 19:30",
-      "payload": {
-        "body": [
-          "Sportovní hala Orlovna, Rtyně v Podkrkonoší",
-          "Srdečně Vás všechny zveme na 4. Tanečně Tradiční ples, který se koná 16. 1. 2027 v Orlovně ve Rtyni v Podkrkonoší.Harmonogram: 19:00 Otevření sálu 19:30 Zahájeni plesu a předtančení skupiny Ballare 19:45 - 22:15 SKUPINA HF BAND 20:30 Předtančení 22:30 - 23:00 Taneční lekce 23:15 - 2:00 SKUPINA KOALA PARTY BAND 23.30 Překvapení plesu 24:00 Losování o hodnotnou hlavní cenu plesu a vydávání tomboly 2:00 Ukončení plesuProdej vstupenek od 1. 12. 2026: 1, POUZE ONLINE WWW.SMSTICKET.CZ za 280kč 2, Na místě pak za 350kč"
-        ],
-        "days": [],
-        "kind": "event",
-        "time": "19:30",
-        "location": "Sportovní hala Orlovna, Rtyně v Podkrkonoší",
-        "cancelled": false,
-        "detail_ok": true,
-        "in_latest": true,
-        "ticket_url": "https://www.smsticket.cz/vstupenky/78819-tanecne-tradicni-ples-sportovni-hala-orlovna-rtyne-v-podkrkonosi",
-        "source_name": "SMS ticket – Orlovna",
-        "detail_error": null,
-        "calendar_only": true,
-        "event_sources": [
-          {
-            "url": "https://www.smsticket.cz/vstupenky/78819-tanecne-tradicni-ples-sportovni-hala-orlovna-rtyne-v-podkrkonosi",
-            "title": "Vstupenky na SMS ticketu"
-          }
-        ],
-        "detail_fetched_at": "2026-12-24T20:17:11.584Z"
-      },
-      "last_seen_at": "2026-12-24T20:17:11.584Z"
-    },
-    {
-      "id": "41908",
-      "source_key": "preschool_menu",
-      "external_url": "https://www.msrtyne.cz/corexdeay/uploads/2026/12/21.12.-25.12.2026.doc",
-      "title": "Jídelníček MŠ 21. 12. – 25. 12. 2026",
-      "category": "Jídelníček MŠ",
-      "event_date": null,
-      "published_at": null,
-      "summary": "Přesnídávky, obědy a svačiny přímo z týdenního jídelníčku MŠ, včetně uvedených alergenů.",
-      "payload": {
-        "body": [],
-        "days": [],
-        "kind": "preschool_menu",
-        "week_end": "2026-12-25",
-        "detail_ok": true,
-        "in_latest": true,
-        "menu_note": "Změna jídelníčku a alergenů vyhrazena.\nDěti mají během celého dne zajištěn pitný režim - slazený, neslazený nápoj, mléko\n\n\nPřejeme klidné, pohodové prožití vánočních svátků, dětem bohatého ježíška a co nejvíce zdravíčka a štěstíčka do Nového roku. \n\nzaměstnanci kuchyně",
-        "week_start": "2026-12-21",
-        "source_name": "Jídelníček MŠ",
-        "detail_error": null,
-        "preschool_days": [
-          {
-            "date": "2026-12-21",
-            "text": "přesnídávka:  chléb s máslem, vařené vejce sypané pažitkou, mléko\n                                                 A1-pšenice, A7\n                            oběd:            pol. zeleninový vývar s nudlemi A1-pšenice, A7, A9\n                                                 vepřová játra dušená na cibulce, rýže, jablko, neslazený nápoj \n                                                 A1-pšenice,  A7\n                          svačina:         ovocný perník, jablko, čaj s citronem,  \n                                                 A1-pšenice, A3, A7",
-            "weekday": "Pondělí"
-          },
-          {
-            "date": "2026-12-22",
-            "text": "přesnídávka:   chléb, šunková pomazánka, kapie, okurka, čaj s citronem\n                                                 A1-pšenice, A7\n                            oběd:            pol. kuřecí vývar s těstovinou A1-pšenice, A7, A9\n                                                 krupicová (špaldová) kaše s čokoládou, jablko,  šťáva \n                                                 A1-pšenice,  A7\n                          svačina:         chléb s máslem, mrkev, okurka, ovocný čaj  \n                                                 A1-pšenice, A3, A7",
-            "weekday": "Úterý"
-          },
-          {
-            "date": "2026-12-23",
-            "text": "přesnídávka:    \n                        oběd:                       Z A V Ř E N O \n                                                 \n                       svačina:",
-            "weekday": "Středa"
-          },
-          {
-            "date": "2026-12-24",
-            "text": "přesnídávka: \n                        oběd:              \n                                                         S V Á T E K  \n                       svačina:",
-            "weekday": "Čtvrtek"
-          },
-          {
-            "date": "2026-12-25",
-            "text": "přesnídávka:\n                       oběd:                        S V Á T E K  \n                                                \n                         svačina:          \n                        ------------------------------------------------------------------------------------------\n                                              \n                \n\nZměna jídelníčku a alergenů vyhrazena.\nDěti mají během celého dne zajištěn pitný režim - slazený, neslazený nápoj, mléko\n\n\nPřejeme klidné, pohodové prožití vánočních svátků, dětem bohatého ježíška a co nejvíce zdravíčka a štěstíčka do Nového roku. \n\nzaměstnanci kuchyně",
-            "weekday": "Pátek"
-          }
-        ],
-        "detail_fetched_at": "2026-12-24T20:17:11.448Z"
-      },
-      "last_seen_at": "2026-12-24T20:17:11.448Z"
+      "last_seen_at": "2026-12-25T10:17:12.332Z"
     },
     {
       "id": "42565",
@@ -6239,9 +6205,9 @@
           }
         ],
         "source_listing": "https://kladskepomezi.cz/kalendar-akci",
-        "detail_fetched_at": "2026-12-24T20:17:11.184Z"
+        "detail_fetched_at": "2026-12-25T10:17:12.170Z"
       },
-      "last_seen_at": "2026-12-24T20:17:11.184Z"
+      "last_seen_at": "2026-12-25T10:17:12.170Z"
     },
     {
       "id": "42564",
@@ -6281,9 +6247,9 @@
           }
         ],
         "source_listing": "https://kladskepomezi.cz/kalendar-akci",
-        "detail_fetched_at": "2026-12-24T20:17:11.184Z"
+        "detail_fetched_at": "2026-12-25T10:17:12.170Z"
       },
-      "last_seen_at": "2026-12-24T20:17:11.184Z"
+      "last_seen_at": "2026-12-25T10:17:12.170Z"
     },
     {
       "id": "35202",
@@ -6323,9 +6289,43 @@
           }
         ],
         "source_listing": "https://kladskepomezi.cz/kalendar-akci",
-        "detail_fetched_at": "2026-12-24T20:17:11.184Z"
+        "detail_fetched_at": "2026-12-25T10:17:12.170Z"
       },
-      "last_seen_at": "2026-12-24T20:17:11.184Z"
+      "last_seen_at": "2026-12-25T10:17:12.170Z"
+    },
+    {
+      "id": "705",
+      "source_key": "koletovka",
+      "external_url": "https://koletovka.cz/#akce-koletovka-hraje-vanocni-koledy-2026-12-24",
+      "title": "Koletovka hraje vánoční koledy",
+      "category": "Spolky a sport",
+      "event_date": "2026-12-24",
+      "published_at": null,
+      "summary": "Nádvoří Na Rychtě, Rtyně v Podkrkonoší (od 22:00)",
+      "payload": {
+        "body": [
+          "Nádvoří Na Rychtě, Rtyně v Podkrkonoší (od 22:00)"
+        ],
+        "days": [],
+        "kind": "event",
+        "time": "22:00",
+        "club_key": "koletovka",
+        "location": "Nádvoří Na Rychtě, Rtyně v Podkrkonoší (od 22:00)",
+        "club_name": "Koletova hornická hudba",
+        "detail_ok": true,
+        "in_latest": false,
+        "source_name": "Koletova hornická hudba",
+        "detail_error": null,
+        "calendar_only": true,
+        "event_sources": [
+          {
+            "url": "https://koletovka.cz/",
+            "title": "Kalendář Koletovy hornické hudby"
+          }
+        ],
+        "detail_fetched_at": "2026-12-24T20:17:12.548Z"
+      },
+      "last_seen_at": "2026-12-24T20:17:12.548Z"
     },
     {
       "id": "46829",
@@ -6351,7 +6351,7 @@
         "detail_error": "Error: Chybí obsah spolkové zprávy",
         "detail_fetched_at": "2026-12-24T20:17:20.959Z"
       },
-      "last_seen_at": "2026-12-24T20:17:20.959Z"
+      "last_seen_at": "2026-12-25T10:17:21.887Z"
     },
     {
       "id": "19245",
@@ -6500,9 +6500,9 @@
         "source_name": "Město Rtyně",
         "detail_error": null,
         "restriction_date": null,
-        "detail_fetched_at": "2026-12-24T10:17:05.547Z"
+        "detail_fetched_at": "2026-12-25T05:17:06.409Z"
       },
-      "last_seen_at": "2026-12-24T20:17:10.739Z"
+      "last_seen_at": "2026-12-25T10:17:11.772Z"
     },
     {
       "id": "44604",
@@ -6558,9 +6558,9 @@
         "source_name": "Město Rtyně",
         "detail_error": null,
         "restriction_date": null,
-        "detail_fetched_at": "2026-12-24T10:17:03.879Z"
+        "detail_fetched_at": "2026-12-25T05:17:04.693Z"
       },
-      "last_seen_at": "2026-12-24T20:17:10.739Z"
+      "last_seen_at": "2026-12-25T10:17:11.772Z"
     },
     {
       "id": "43969",
@@ -6599,9 +6599,9 @@
         "source_name": "ZŠ a ZUŠ Rtyně",
         "detail_error": null,
         "restriction_date": null,
-        "detail_fetched_at": "2026-12-24T10:17:03.607Z"
+        "detail_fetched_at": "2026-12-25T05:17:04.030Z"
       },
-      "last_seen_at": "2026-12-24T20:17:03.491Z"
+      "last_seen_at": "2026-12-25T10:17:04.864Z"
     },
     {
       "id": "43902",
@@ -6624,9 +6624,9 @@
         "in_latest": true,
         "source_name": "FBC Orel Rtyně",
         "detail_error": null,
-        "detail_fetched_at": "2026-12-24T20:17:20.643Z"
+        "detail_fetched_at": "2026-12-25T10:17:22.540Z"
       },
-      "last_seen_at": "2026-12-24T20:17:20.643Z"
+      "last_seen_at": "2026-12-25T10:17:22.540Z"
     },
     {
       "id": "19244",
@@ -6910,9 +6910,9 @@
         "in_latest": true,
         "source_name": "FBC Orel Rtyně",
         "detail_error": null,
-        "detail_fetched_at": "2026-12-24T20:17:20.643Z"
+        "detail_fetched_at": "2026-12-25T10:17:22.540Z"
       },
-      "last_seen_at": "2026-12-24T20:17:20.643Z"
+      "last_seen_at": "2026-12-25T10:17:22.540Z"
     },
     {
       "id": "34189",
@@ -7178,9 +7178,9 @@
         "source_name": "Skaut – Permoník",
         "detail_error": null,
         "calendar_only": true,
-        "detail_fetched_at": "2026-12-24T20:17:12.357Z"
+        "detail_fetched_at": "2026-12-25T10:17:13.366Z"
       },
-      "last_seen_at": "2026-12-24T20:17:12.357Z"
+      "last_seen_at": "2026-12-25T10:17:13.366Z"
     },
     {
       "id": "42602",
@@ -7212,9 +7212,9 @@
         "source_name": "Skaut – Permoník",
         "detail_error": null,
         "calendar_only": true,
-        "detail_fetched_at": "2026-12-24T20:17:12.357Z"
+        "detail_fetched_at": "2026-12-25T10:17:13.366Z"
       },
-      "last_seen_at": "2026-12-24T20:17:12.357Z"
+      "last_seen_at": "2026-12-25T10:17:13.366Z"
     },
     {
       "id": "41363",
@@ -7245,9 +7245,9 @@
         "attachments": [],
         "source_name": "Skaut – Permoník",
         "detail_error": null,
-        "detail_fetched_at": "2026-12-24T20:17:12.357Z"
+        "detail_fetched_at": "2026-12-25T10:17:13.366Z"
       },
-      "last_seen_at": "2026-12-24T20:17:12.357Z"
+      "last_seen_at": "2026-12-25T10:17:13.366Z"
     },
     {
       "id": "44052",
@@ -7276,9 +7276,9 @@
         "in_latest": true,
         "source_name": "Hrad Vízmburk",
         "detail_error": null,
-        "detail_fetched_at": "2026-12-24T20:17:12.704Z"
+        "detail_fetched_at": "2026-12-25T10:17:13.749Z"
       },
-      "last_seen_at": "2026-12-24T20:17:12.704Z"
+      "last_seen_at": "2026-12-25T10:17:13.749Z"
     },
     {
       "id": "41139",
@@ -7305,9 +7305,9 @@
         "source_name": "Město Rtyně",
         "detail_error": null,
         "restriction_date": null,
-        "detail_fetched_at": "2026-12-24T10:17:08.893Z"
+        "detail_fetched_at": "2026-12-25T05:17:09.743Z"
       },
-      "last_seen_at": "2026-12-24T20:17:10.739Z"
+      "last_seen_at": "2026-12-25T10:17:11.772Z"
     },
     {
       "id": "41138",
@@ -7335,9 +7335,9 @@
         "source_name": "Město Rtyně",
         "detail_error": null,
         "restriction_date": null,
-        "detail_fetched_at": "2026-12-24T10:17:07.241Z"
+        "detail_fetched_at": "2026-12-25T05:17:08.083Z"
       },
-      "last_seen_at": "2026-12-24T20:17:10.739Z"
+      "last_seen_at": "2026-12-25T10:17:11.772Z"
     },
     {
       "id": "42058",
@@ -7387,9 +7387,9 @@
         "source_name": "Městský rozhlas",
         "detail_error": null,
         "broadcast_date": "2026-12-17",
-        "detail_fetched_at": "2026-12-24T20:17:44.133Z"
+        "detail_fetched_at": "2026-12-25T10:17:44.665Z"
       },
-      "last_seen_at": "2026-12-24T20:17:44.133Z"
+      "last_seen_at": "2026-12-25T10:17:44.665Z"
     },
     {
       "id": "40828",
@@ -7413,9 +7413,9 @@
         "in_latest": true,
         "source_name": "FBC Orel Rtyně",
         "detail_error": null,
-        "detail_fetched_at": "2026-12-24T20:17:20.643Z"
+        "detail_fetched_at": "2026-12-25T10:17:22.540Z"
       },
-      "last_seen_at": "2026-12-24T20:17:20.643Z"
+      "last_seen_at": "2026-12-25T10:17:22.540Z"
     },
     {
       "id": "40492",
@@ -7448,9 +7448,9 @@
         "source_name": "Město Rtyně",
         "detail_error": null,
         "restriction_date": null,
-        "detail_fetched_at": "2026-12-24T20:17:07.367Z"
+        "detail_fetched_at": "2026-12-25T10:17:08.410Z"
       },
-      "last_seen_at": "2026-12-24T20:17:10.739Z"
+      "last_seen_at": "2026-12-25T10:17:11.772Z"
     },
     {
       "id": "40272",
@@ -7499,9 +7499,9 @@
         "source_name": "Město Rtyně",
         "detail_error": null,
         "restriction_date": null,
-        "detail_fetched_at": "2026-12-24T20:17:03.933Z"
+        "detail_fetched_at": "2026-12-25T10:17:05.067Z"
       },
-      "last_seen_at": "2026-12-24T20:17:10.739Z"
+      "last_seen_at": "2026-12-25T10:17:11.772Z"
     },
     {
       "id": "39645",
@@ -7542,9 +7542,9 @@
         "attachments": [],
         "source_name": "Skaut – Permoník",
         "detail_error": null,
-        "detail_fetched_at": "2026-12-24T20:17:12.357Z"
+        "detail_fetched_at": "2026-12-25T10:17:13.366Z"
       },
-      "last_seen_at": "2026-12-24T20:17:12.357Z"
+      "last_seen_at": "2026-12-25T10:17:13.366Z"
     },
     {
       "id": "39726",
@@ -7567,9 +7567,9 @@
         "in_latest": true,
         "source_name": "FBC Orel Rtyně",
         "detail_error": null,
-        "detail_fetched_at": "2026-12-24T20:17:20.643Z"
+        "detail_fetched_at": "2026-12-25T10:17:22.540Z"
       },
-      "last_seen_at": "2026-12-24T20:17:20.643Z"
+      "last_seen_at": "2026-12-25T10:17:22.540Z"
     },
     {
       "id": "39357",
@@ -7617,9 +7617,9 @@
         "source_name": "Město Rtyně",
         "detail_error": null,
         "restriction_date": null,
-        "detail_fetched_at": "2026-12-24T10:17:15.964Z"
+        "detail_fetched_at": "2026-12-25T05:17:16.683Z"
       },
-      "last_seen_at": "2026-12-24T20:17:10.739Z"
+      "last_seen_at": "2026-12-25T10:17:11.772Z"
     },
     {
       "id": "39356",
@@ -7667,9 +7667,9 @@
         "source_name": "Město Rtyně",
         "detail_error": null,
         "restriction_date": null,
-        "detail_fetched_at": "2026-12-24T10:17:14.178Z"
+        "detail_fetched_at": "2026-12-25T05:17:14.931Z"
       },
-      "last_seen_at": "2026-12-24T20:17:10.739Z"
+      "last_seen_at": "2026-12-25T10:17:11.772Z"
     },
     {
       "id": "39348",
@@ -7771,9 +7771,9 @@
         "source_name": "Město Rtyně",
         "detail_error": null,
         "restriction_date": null,
-        "detail_fetched_at": "2026-12-24T10:17:10.667Z"
+        "detail_fetched_at": "2026-12-25T05:17:11.461Z"
       },
-      "last_seen_at": "2026-12-24T20:17:10.739Z"
+      "last_seen_at": "2026-12-25T10:17:11.772Z"
     },
     {
       "id": "17277",
@@ -7854,9 +7854,9 @@
         "source_name": "Město Rtyně",
         "detail_error": null,
         "restriction_date": null,
-        "detail_fetched_at": "2026-12-24T20:17:05.638Z"
+        "detail_fetched_at": "2026-12-25T10:17:06.717Z"
       },
-      "last_seen_at": "2026-12-24T20:17:10.739Z"
+      "last_seen_at": "2026-12-25T10:17:11.772Z"
     },
     {
       "id": "37644",
@@ -7876,9 +7876,9 @@
         "in_latest": true,
         "source_name": "MŠ Rtyně",
         "detail_error": null,
-        "detail_fetched_at": "2026-12-24T20:17:02.486Z"
+        "detail_fetched_at": "2026-12-25T10:17:04.863Z"
       },
-      "last_seen_at": "2026-12-24T20:17:02.486Z"
+      "last_seen_at": "2026-12-25T10:17:04.863Z"
     },
     {
       "id": "37389",
@@ -7900,9 +7900,9 @@
         "in_latest": true,
         "source_name": "MŠ Rtyně",
         "detail_error": null,
-        "detail_fetched_at": "2026-12-24T20:17:02.486Z"
+        "detail_fetched_at": "2026-12-25T10:17:04.863Z"
       },
-      "last_seen_at": "2026-12-24T20:17:02.486Z"
+      "last_seen_at": "2026-12-25T10:17:04.863Z"
     },
     {
       "id": "37797",
@@ -7925,9 +7925,9 @@
         "in_latest": true,
         "source_name": "FBC Orel Rtyně",
         "detail_error": null,
-        "detail_fetched_at": "2026-12-24T20:17:20.643Z"
+        "detail_fetched_at": "2026-12-25T10:17:22.540Z"
       },
-      "last_seen_at": "2026-12-24T20:17:20.643Z"
+      "last_seen_at": "2026-12-25T10:17:22.540Z"
     },
     {
       "id": "37778",
@@ -8030,9 +8030,9 @@
         "source_name": "Město Rtyně",
         "detail_error": null,
         "restriction_date": null,
-        "detail_fetched_at": "2026-12-24T10:17:12.446Z"
+        "detail_fetched_at": "2026-12-25T05:17:13.187Z"
       },
-      "last_seen_at": "2026-12-24T20:17:10.739Z"
+      "last_seen_at": "2026-12-25T10:17:11.772Z"
     },
     {
       "id": "37423",
@@ -8060,9 +8060,9 @@
         "source_name": "Město Rtyně",
         "detail_error": null,
         "restriction_date": null,
-        "detail_fetched_at": "2026-12-24T10:17:17.691Z"
+        "detail_fetched_at": "2026-12-25T05:17:18.406Z"
       },
-      "last_seen_at": "2026-12-24T20:17:10.739Z"
+      "last_seen_at": "2026-12-25T10:17:11.772Z"
     },
     {
       "id": "30443",
@@ -8210,9 +8210,9 @@
         "source_name": "ZŠ a ZUŠ Rtyně",
         "detail_error": null,
         "restriction_date": null,
-        "detail_fetched_at": "2026-12-24T10:17:03.446Z"
+        "detail_fetched_at": "2026-12-25T05:17:04.049Z"
       },
-      "last_seen_at": "2026-12-24T20:17:03.491Z"
+      "last_seen_at": "2026-12-25T10:17:04.864Z"
     },
     {
       "id": "36911",
@@ -8680,9 +8680,9 @@
         "source_name": "ZŠ a ZUŠ Rtyně",
         "detail_error": null,
         "restriction_date": null,
-        "detail_fetched_at": "2026-12-24T10:17:04.936Z"
+        "detail_fetched_at": "2026-12-25T05:17:05.033Z"
       },
-      "last_seen_at": "2026-12-24T20:17:03.491Z"
+      "last_seen_at": "2026-12-25T10:17:04.864Z"
     },
     {
       "id": "36912",
@@ -8747,9 +8747,9 @@
         "source_name": "ZŠ a ZUŠ Rtyně",
         "detail_error": null,
         "restriction_date": null,
-        "detail_fetched_at": "2026-12-24T10:17:04.962Z"
+        "detail_fetched_at": "2026-12-25T05:17:05.961Z"
       },
-      "last_seen_at": "2026-12-24T20:17:03.491Z"
+      "last_seen_at": "2026-12-25T10:17:04.864Z"
     },
     {
       "id": "36650",
@@ -8770,9 +8770,9 @@
         "in_latest": true,
         "source_name": "MŠ Rtyně",
         "detail_error": null,
-        "detail_fetched_at": "2026-12-24T20:17:02.486Z"
+        "detail_fetched_at": "2026-12-25T10:17:04.863Z"
       },
-      "last_seen_at": "2026-12-24T20:17:02.486Z"
+      "last_seen_at": "2026-12-25T10:17:04.863Z"
     },
     {
       "id": "36392",
@@ -8793,9 +8793,9 @@
         "in_latest": true,
         "source_name": "MŠ Rtyně",
         "detail_error": null,
-        "detail_fetched_at": "2026-12-24T20:17:02.486Z"
+        "detail_fetched_at": "2026-12-25T10:17:04.863Z"
       },
-      "last_seen_at": "2026-12-24T20:17:02.486Z"
+      "last_seen_at": "2026-12-25T10:17:04.863Z"
     },
     {
       "id": "36805",
@@ -8818,9 +8818,9 @@
         "in_latest": true,
         "source_name": "FBC Orel Rtyně",
         "detail_error": null,
-        "detail_fetched_at": "2026-12-24T20:17:20.643Z"
+        "detail_fetched_at": "2026-12-25T10:17:22.540Z"
       },
-      "last_seen_at": "2026-12-24T20:17:20.643Z"
+      "last_seen_at": "2026-12-25T10:17:22.540Z"
     },
     {
       "id": "36555",
@@ -8843,9 +8843,9 @@
         "in_latest": true,
         "source_name": "FBC Orel Rtyně",
         "detail_error": null,
-        "detail_fetched_at": "2026-12-24T20:17:20.643Z"
+        "detail_fetched_at": "2026-12-25T10:17:22.540Z"
       },
-      "last_seen_at": "2026-12-24T20:17:20.643Z"
+      "last_seen_at": "2026-12-25T10:17:22.540Z"
     },
     {
       "id": "20101",
@@ -9420,9 +9420,9 @@
         "attachments": [],
         "source_name": "Kalendář města",
         "detail_error": null,
-        "detail_fetched_at": "2026-12-24T20:17:13.940Z"
+        "detail_fetched_at": "2026-12-25T10:17:15.097Z"
       },
-      "last_seen_at": "2026-12-24T20:17:13.940Z"
+      "last_seen_at": "2026-12-25T10:17:15.097Z"
     },
     {
       "id": "34430",
@@ -9450,9 +9450,9 @@
         "source_name": "Město Rtyně",
         "detail_error": null,
         "restriction_date": null,
-        "detail_fetched_at": "2026-12-24T20:17:09.048Z"
+        "detail_fetched_at": "2026-12-25T10:17:10.084Z"
       },
-      "last_seen_at": "2026-12-24T20:17:10.739Z"
+      "last_seen_at": "2026-12-25T10:17:11.772Z"
     },
     {
       "id": "4492",
@@ -9566,9 +9566,9 @@
         "source_name": "Městský rozhlas",
         "detail_error": null,
         "broadcast_date": "2026-12-10",
-        "detail_fetched_at": "2026-12-24T20:17:44.133Z"
+        "detail_fetched_at": "2026-12-25T10:17:44.665Z"
       },
-      "last_seen_at": "2026-12-24T20:17:44.133Z"
+      "last_seen_at": "2026-12-25T10:17:44.665Z"
     },
     {
       "id": "33411",
@@ -9808,7 +9808,7 @@
       "external_url": "https://www.rtyne.cz/betlem-ve-sklipku-na-rychte",
       "title": "Betlém ve sklípku Na Rychtě",
       "category": "Akce",
-      "event_date": "2026-12-24",
+      "event_date": "2026-12-25",
       "published_at": "2026-12-09T00:00:00.000Z",
       "summary": "Přijďte se naladit na vánoční atmosféru a navštivte betlém ve sklípku Na Rychtě ve Rtyni v Podkrkonoší. Betlém je otevřen od 7. do 31. prosince 2026, každý den od 8 do 17 hodin, včetně víkendů a svátků. Srdečně vás zveme k návštěvě!",
       "payload": {
@@ -9847,9 +9847,9 @@
         "attachments": [],
         "source_name": "Kalendář města",
         "detail_error": null,
-        "detail_fetched_at": "2026-12-24T20:17:13.940Z"
+        "detail_fetched_at": "2026-12-25T10:17:15.097Z"
       },
-      "last_seen_at": "2026-12-24T20:17:13.940Z"
+      "last_seen_at": "2026-12-25T10:17:15.097Z"
     },
     {
       "id": "31927",
@@ -10370,9 +10370,9 @@
         "in_latest": true,
         "source_name": "Hrad Vízmburk",
         "detail_error": null,
-        "detail_fetched_at": "2026-12-24T20:17:12.704Z"
+        "detail_fetched_at": "2026-12-25T10:17:13.749Z"
       },
-      "last_seen_at": "2026-12-24T20:17:12.704Z"
+      "last_seen_at": "2026-12-25T10:17:13.749Z"
     },
     {
       "id": "28345",
@@ -10832,9 +10832,9 @@
         "source_name": "Městský rozhlas",
         "detail_error": null,
         "broadcast_date": "2026-12-03",
-        "detail_fetched_at": "2026-12-24T20:17:44.133Z"
+        "detail_fetched_at": "2026-12-25T10:17:44.665Z"
       },
-      "last_seen_at": "2026-12-24T20:17:44.133Z"
+      "last_seen_at": "2026-12-25T10:17:44.665Z"
     },
     {
       "id": "26781",
@@ -10970,9 +10970,9 @@
         "in_latest": true,
         "source_name": "MŠ Rtyně",
         "detail_error": null,
-        "detail_fetched_at": "2026-12-24T20:17:02.486Z"
+        "detail_fetched_at": "2026-12-25T10:17:04.863Z"
       },
-      "last_seen_at": "2026-12-24T20:17:02.486Z"
+      "last_seen_at": "2026-12-25T10:17:04.863Z"
     },
     {
       "id": "25854",
@@ -11141,9 +11141,9 @@
         "attachments": [],
         "source_name": "TŠ Bonifác",
         "detail_error": null,
-        "detail_fetched_at": "2026-12-24T20:17:12.856Z"
+        "detail_fetched_at": "2026-12-25T10:17:13.838Z"
       },
-      "last_seen_at": "2026-12-24T20:17:12.856Z"
+      "last_seen_at": "2026-12-25T10:17:13.838Z"
     },
     {
       "id": "24693",
@@ -11451,9 +11451,9 @@
         "in_latest": true,
         "source_name": "MŠ Rtyně",
         "detail_error": null,
-        "detail_fetched_at": "2026-12-24T20:17:02.486Z"
+        "detail_fetched_at": "2026-12-25T10:17:04.863Z"
       },
-      "last_seen_at": "2026-12-24T20:17:02.486Z"
+      "last_seen_at": "2026-12-25T10:17:04.863Z"
     },
     {
       "id": "23020",
@@ -11474,9 +11474,9 @@
         "in_latest": true,
         "source_name": "MŠ Rtyně",
         "detail_error": null,
-        "detail_fetched_at": "2026-12-24T20:17:02.486Z"
+        "detail_fetched_at": "2026-12-25T10:17:04.863Z"
       },
-      "last_seen_at": "2026-12-24T20:17:02.486Z"
+      "last_seen_at": "2026-12-25T10:17:04.863Z"
     },
     {
       "id": "20097",
@@ -12030,9 +12030,9 @@
         "source_name": "Město Rtyně",
         "detail_error": null,
         "restriction_date": null,
-        "detail_fetched_at": "2026-12-24T20:17:10.739Z"
+        "detail_fetched_at": "2026-12-25T10:17:11.772Z"
       },
-      "last_seen_at": "2026-12-24T20:17:10.739Z"
+      "last_seen_at": "2026-12-25T10:17:11.772Z"
     },
     {
       "id": "21016",
@@ -12153,9 +12153,9 @@
         "source_name": "Městský rozhlas",
         "detail_error": null,
         "broadcast_date": "2026-11-26",
-        "detail_fetched_at": "2026-12-24T20:17:44.133Z"
+        "detail_fetched_at": "2026-12-25T10:17:44.665Z"
       },
-      "last_seen_at": "2026-12-24T20:17:44.133Z"
+      "last_seen_at": "2026-12-25T10:17:44.665Z"
     },
     {
       "id": "20092",
@@ -12417,9 +12417,9 @@
         "attachments": [],
         "source_name": "Skaut – Permoník",
         "detail_error": null,
-        "detail_fetched_at": "2026-12-24T20:17:12.357Z"
+        "detail_fetched_at": "2026-12-25T10:17:13.366Z"
       },
-      "last_seen_at": "2026-12-24T20:17:12.357Z"
+      "last_seen_at": "2026-12-25T10:17:13.366Z"
     },
     {
       "id": "18982",
@@ -13093,9 +13093,9 @@
         "source_name": "ZŠ a ZUŠ Rtyně",
         "detail_error": null,
         "restriction_date": null,
-        "detail_fetched_at": "2026-12-24T10:17:06.423Z"
+        "detail_fetched_at": "2026-12-25T05:17:05.991Z"
       },
-      "last_seen_at": "2026-12-24T20:17:03.491Z"
+      "last_seen_at": "2026-12-25T10:17:04.864Z"
     },
     {
       "id": "17980",
@@ -13160,9 +13160,9 @@
         "source_name": "ZŠ a ZUŠ Rtyně",
         "detail_error": null,
         "restriction_date": null,
-        "detail_fetched_at": "2026-12-24T10:17:06.443Z"
+        "detail_fetched_at": "2026-12-25T05:17:06.738Z"
       },
-      "last_seen_at": "2026-12-24T20:17:03.491Z"
+      "last_seen_at": "2026-12-25T10:17:04.864Z"
     },
     {
       "id": "17652",
@@ -13669,9 +13669,9 @@
         "attachments": [],
         "source_name": "TŠ Bonifác",
         "detail_error": null,
-        "detail_fetched_at": "2026-12-24T20:17:12.856Z"
+        "detail_fetched_at": "2026-12-25T10:17:13.838Z"
       },
-      "last_seen_at": "2026-12-24T20:17:12.856Z"
+      "last_seen_at": "2026-12-25T10:17:13.838Z"
     },
     {
       "id": "7430",
@@ -13816,9 +13816,9 @@
         "source_name": "ZŠ a ZUŠ Rtyně",
         "detail_error": null,
         "restriction_date": null,
-        "detail_fetched_at": "2026-12-24T20:17:03.464Z"
+        "detail_fetched_at": "2026-12-25T10:17:04.862Z"
       },
-      "last_seen_at": "2026-12-24T20:17:03.491Z"
+      "last_seen_at": "2026-12-25T10:17:04.864Z"
     },
     {
       "id": "13684",
@@ -13845,9 +13845,9 @@
         "source_name": "ZŠ a ZUŠ Rtyně",
         "detail_error": null,
         "restriction_date": null,
-        "detail_fetched_at": "2026-12-24T20:17:03.491Z"
+        "detail_fetched_at": "2026-12-25T10:17:04.863Z"
       },
-      "last_seen_at": "2026-12-24T20:17:03.491Z"
+      "last_seen_at": "2026-12-25T10:17:04.864Z"
     },
     {
       "id": "13224",
@@ -13878,9 +13878,9 @@
         "attachments": [],
         "source_name": "Skaut – Permoník",
         "detail_error": null,
-        "detail_fetched_at": "2026-12-24T20:17:12.357Z"
+        "detail_fetched_at": "2026-12-25T10:17:13.366Z"
       },
-      "last_seen_at": "2026-12-24T20:17:12.357Z"
+      "last_seen_at": "2026-12-25T10:17:13.366Z"
     },
     {
       "id": "12943",
@@ -13902,9 +13902,9 @@
         "in_latest": true,
         "source_name": "MŠ Rtyně",
         "detail_error": null,
-        "detail_fetched_at": "2026-12-24T20:17:02.486Z"
+        "detail_fetched_at": "2026-12-25T10:17:04.863Z"
       },
-      "last_seen_at": "2026-12-24T20:17:02.486Z"
+      "last_seen_at": "2026-12-25T10:17:04.863Z"
     },
     {
       "id": "15297",
@@ -13996,9 +13996,9 @@
         "attachments": [],
         "source_name": "TŠ Bonifác",
         "detail_error": null,
-        "detail_fetched_at": "2026-12-24T20:17:12.856Z"
+        "detail_fetched_at": "2026-12-25T10:17:13.838Z"
       },
-      "last_seen_at": "2026-12-24T20:17:12.856Z"
+      "last_seen_at": "2026-12-25T10:17:13.838Z"
     },
     {
       "id": "12910",
@@ -14033,9 +14033,9 @@
         "source_name": "Městský rozhlas",
         "detail_error": null,
         "broadcast_date": "2026-11-19",
-        "detail_fetched_at": "2026-12-24T20:17:44.133Z"
+        "detail_fetched_at": "2026-12-25T10:17:44.665Z"
       },
-      "last_seen_at": "2026-12-24T20:17:44.133Z"
+      "last_seen_at": "2026-12-25T10:17:44.665Z"
     },
     {
       "id": "252",
@@ -14437,9 +14437,9 @@
         "attachments": [],
         "source_name": "Skaut – Permoník",
         "detail_error": null,
-        "detail_fetched_at": "2026-12-24T20:17:12.357Z"
+        "detail_fetched_at": "2026-12-25T10:17:13.366Z"
       },
-      "last_seen_at": "2026-12-24T20:17:12.357Z"
+      "last_seen_at": "2026-12-25T10:17:13.366Z"
     },
     {
       "id": "11274",
@@ -14507,9 +14507,9 @@
         "attachments": [],
         "source_name": "Skaut – Permoník",
         "detail_error": null,
-        "detail_fetched_at": "2026-12-24T20:17:12.357Z"
+        "detail_fetched_at": "2026-12-25T10:17:13.366Z"
       },
-      "last_seen_at": "2026-12-24T20:17:12.357Z"
+      "last_seen_at": "2026-12-25T10:17:13.366Z"
     },
     {
       "id": "10653",
@@ -14721,10 +14721,10 @@
         "source_name": "TJ Baník – fotbal",
         "detail_error": null,
         "original_credit": "Publikováno: 16. listopadu 2026 | Autor: dusanbrat",
-        "detail_fetched_at": "2026-12-24T20:17:16.503Z",
+        "detail_fetched_at": "2026-12-25T10:17:17.431Z",
         "football_category": "Muži A"
       },
-      "last_seen_at": "2026-12-24T20:17:16.503Z"
+      "last_seen_at": "2026-12-25T10:17:17.431Z"
     },
     {
       "id": "9918",
@@ -14803,10 +14803,10 @@
         "source_name": "TJ Baník – fotbal",
         "detail_error": null,
         "original_credit": "Publikováno: 16. listopadu 2026 | Autor: dusanbrat",
-        "detail_fetched_at": "2026-12-24T20:17:16.503Z",
+        "detail_fetched_at": "2026-12-25T10:17:17.431Z",
         "football_category": "Muži A"
       },
-      "last_seen_at": "2026-12-24T20:17:16.503Z"
+      "last_seen_at": "2026-12-25T10:17:17.431Z"
     },
     {
       "id": "4959",
@@ -14901,9 +14901,9 @@
         "attachments": [],
         "source_name": "Skaut – Permoník",
         "detail_error": null,
-        "detail_fetched_at": "2026-12-24T20:17:12.357Z"
+        "detail_fetched_at": "2026-12-25T10:17:13.366Z"
       },
-      "last_seen_at": "2026-12-24T20:17:12.357Z"
+      "last_seen_at": "2026-12-25T10:17:13.366Z"
     },
     {
       "id": "11896",
@@ -14932,9 +14932,9 @@
         "in_latest": true,
         "source_name": "Hrad Vízmburk",
         "detail_error": null,
-        "detail_fetched_at": "2026-12-24T20:17:12.704Z"
+        "detail_fetched_at": "2026-12-25T10:17:13.749Z"
       },
-      "last_seen_at": "2026-12-24T20:17:12.704Z"
+      "last_seen_at": "2026-12-25T10:17:13.749Z"
     },
     {
       "id": "8000",
@@ -15167,9 +15167,9 @@
         "in_latest": true,
         "source_name": "Hrad Vízmburk",
         "detail_error": null,
-        "detail_fetched_at": "2026-12-24T20:17:12.704Z"
+        "detail_fetched_at": "2026-12-25T10:17:13.749Z"
       },
-      "last_seen_at": "2026-12-24T20:17:12.704Z"
+      "last_seen_at": "2026-12-25T10:17:13.749Z"
     },
     {
       "id": "7112",
@@ -15428,9 +15428,9 @@
         "source_name": "Městský rozhlas",
         "detail_error": null,
         "broadcast_date": "2026-11-12",
-        "detail_fetched_at": "2026-12-24T20:17:44.133Z"
+        "detail_fetched_at": "2026-12-25T10:17:44.665Z"
       },
-      "last_seen_at": "2026-12-24T20:17:44.133Z"
+      "last_seen_at": "2026-12-25T10:17:44.665Z"
     },
     {
       "id": "6343",
@@ -16602,9 +16602,9 @@
         "source_name": "Městský rozhlas",
         "detail_error": null,
         "broadcast_date": "2026-11-05",
-        "detail_fetched_at": "2026-12-24T20:17:44.133Z"
+        "detail_fetched_at": "2026-12-25T10:17:44.665Z"
       },
-      "last_seen_at": "2026-12-24T20:17:44.133Z"
+      "last_seen_at": "2026-12-25T10:17:44.665Z"
     },
     {
       "id": "213",
@@ -16850,9 +16850,9 @@
         "source_name": "VAK Rtyně",
         "detail_error": null,
         "restriction_date": "2026-11-10",
-        "detail_fetched_at": "2026-12-24T20:17:02.845Z"
+        "detail_fetched_at": "2026-12-25T10:17:04.859Z"
       },
-      "last_seen_at": "2026-12-24T20:17:04.313Z"
+      "last_seen_at": "2026-12-25T10:17:06.315Z"
     },
     {
       "id": "259",
@@ -17468,9 +17468,9 @@
         "attachments": [],
         "source_name": "TŠ Bonifác",
         "detail_error": null,
-        "detail_fetched_at": "2026-12-24T20:17:12.856Z"
+        "detail_fetched_at": "2026-12-25T10:17:13.838Z"
       },
-      "last_seen_at": "2026-12-24T20:17:12.856Z"
+      "last_seen_at": "2026-12-25T10:17:13.838Z"
     },
     {
       "id": "847",
@@ -17546,9 +17546,9 @@
         "attachments": [],
         "source_name": "TŠ Bonifác",
         "detail_error": null,
-        "detail_fetched_at": "2026-12-24T20:17:12.856Z"
+        "detail_fetched_at": "2026-12-25T10:17:13.838Z"
       },
-      "last_seen_at": "2026-12-24T20:17:12.856Z"
+      "last_seen_at": "2026-12-25T10:17:13.838Z"
     },
     {
       "id": "221",
@@ -17584,9 +17584,9 @@
         "attachments": [],
         "source_name": "Skaut – Permoník",
         "detail_error": null,
-        "detail_fetched_at": "2026-12-24T20:17:12.357Z"
+        "detail_fetched_at": "2026-12-25T10:17:13.366Z"
       },
-      "last_seen_at": "2026-12-24T20:17:12.357Z"
+      "last_seen_at": "2026-12-25T10:17:13.366Z"
     },
     {
       "id": "220",
@@ -17681,9 +17681,9 @@
         "source_name": "VAK Rtyně",
         "detail_error": null,
         "restriction_date": "2026-10-27",
-        "detail_fetched_at": "2026-12-24T20:17:03.354Z"
+        "detail_fetched_at": "2026-12-25T10:17:05.375Z"
       },
-      "last_seen_at": "2026-12-24T20:17:04.313Z"
+      "last_seen_at": "2026-12-25T10:17:06.315Z"
     },
     {
       "id": "11",
@@ -17712,9 +17712,9 @@
         "source_name": "VAK Rtyně",
         "detail_error": null,
         "restriction_date": null,
-        "detail_fetched_at": "2026-12-24T20:17:03.326Z"
+        "detail_fetched_at": "2026-12-25T10:17:05.329Z"
       },
-      "last_seen_at": "2026-12-24T20:17:04.313Z"
+      "last_seen_at": "2026-12-25T10:17:06.315Z"
     },
     {
       "id": "10",
@@ -17743,9 +17743,9 @@
         "source_name": "VAK Rtyně",
         "detail_error": null,
         "restriction_date": null,
-        "detail_fetched_at": "2026-12-24T20:17:02.877Z"
+        "detail_fetched_at": "2026-12-25T10:17:04.860Z"
       },
-      "last_seen_at": "2026-12-24T20:17:04.313Z"
+      "last_seen_at": "2026-12-25T10:17:06.315Z"
     },
     {
       "id": "4265",
@@ -17824,10 +17824,10 @@
         "source_name": "TJ Baník – fotbal",
         "detail_error": null,
         "original_credit": "Vytvořeno: 25.10.2026 16:45 | Autor: dusanbrat",
-        "detail_fetched_at": "2026-12-24T20:17:16.503Z",
+        "detail_fetched_at": "2026-12-25T10:17:17.431Z",
         "football_category": "Galerie"
       },
-      "last_seen_at": "2026-12-24T20:17:16.503Z"
+      "last_seen_at": "2026-12-25T10:17:17.431Z"
     },
     {
       "id": "4264",
@@ -17906,10 +17906,10 @@
         "source_name": "TJ Baník – fotbal",
         "detail_error": null,
         "original_credit": "Vytvořeno: 25.10.2026 16:48 | Autor: dusanbrat",
-        "detail_fetched_at": "2026-12-24T20:17:16.503Z",
+        "detail_fetched_at": "2026-12-25T10:17:17.431Z",
         "football_category": "Galerie"
       },
-      "last_seen_at": "2026-12-24T20:17:16.503Z"
+      "last_seen_at": "2026-12-25T10:17:17.431Z"
     },
     {
       "id": "4955",
@@ -18526,9 +18526,9 @@
         "source_name": "Městský rozhlas",
         "detail_error": null,
         "broadcast_date": "2026-10-22",
-        "detail_fetched_at": "2026-12-24T20:17:44.133Z"
+        "detail_fetched_at": "2026-12-25T10:17:44.665Z"
       },
-      "last_seen_at": "2026-12-24T20:17:44.133Z"
+      "last_seen_at": "2026-12-25T10:17:44.665Z"
     },
     {
       "id": "25",
@@ -18587,9 +18587,9 @@
         "source_name": "VAK Rtyně",
         "detail_error": null,
         "restriction_date": null,
-        "detail_fetched_at": "2026-12-24T20:17:03.803Z"
+        "detail_fetched_at": "2026-12-25T10:17:05.816Z"
       },
-      "last_seen_at": "2026-12-24T20:17:04.313Z"
+      "last_seen_at": "2026-12-25T10:17:06.315Z"
     },
     {
       "id": "257",
@@ -18682,9 +18682,9 @@
         "source_name": "VAK Rtyně",
         "detail_error": null,
         "restriction_date": "2026-10-21",
-        "detail_fetched_at": "2026-12-24T20:17:03.829Z"
+        "detail_fetched_at": "2026-12-25T10:17:05.825Z"
       },
-      "last_seen_at": "2026-12-24T20:17:04.313Z"
+      "last_seen_at": "2026-12-25T10:17:06.315Z"
     },
     {
       "id": "4956",
@@ -18868,9 +18868,9 @@
         "source_name": "VAK Rtyně",
         "detail_error": null,
         "restriction_date": null,
-        "detail_fetched_at": "2026-12-24T20:17:04.313Z"
+        "detail_fetched_at": "2026-12-25T10:17:06.315Z"
       },
-      "last_seen_at": "2026-12-24T20:17:04.313Z"
+      "last_seen_at": "2026-12-25T10:17:06.315Z"
     },
     {
       "id": "15",
@@ -18899,9 +18899,9 @@
         "source_name": "VAK Rtyně",
         "detail_error": null,
         "restriction_date": null,
-        "detail_fetched_at": "2026-12-24T20:17:04.286Z"
+        "detail_fetched_at": "2026-12-25T10:17:06.291Z"
       },
-      "last_seen_at": "2026-12-24T20:17:04.313Z"
+      "last_seen_at": "2026-12-25T10:17:06.315Z"
     },
     {
       "id": "4",
@@ -19053,9 +19053,9 @@
         "source_name": "Městský rozhlas",
         "detail_error": null,
         "broadcast_date": "2026-10-08",
-        "detail_fetched_at": "2026-12-24T20:17:44.133Z"
+        "detail_fetched_at": "2026-12-25T10:17:44.665Z"
       },
-      "last_seen_at": "2026-12-24T20:17:44.133Z"
+      "last_seen_at": "2026-12-25T10:17:44.665Z"
     },
     {
       "id": "34",
@@ -19270,10 +19270,10 @@
         "source_name": "TJ Baník – fotbal",
         "detail_error": null,
         "original_credit": "Publikováno: 5. října 2026 | Autor: petrlnenicka",
-        "detail_fetched_at": "2026-12-24T20:17:16.503Z",
+        "detail_fetched_at": "2026-12-25T10:17:17.431Z",
         "football_category": "Muži A"
       },
-      "last_seen_at": "2026-12-24T20:17:16.503Z"
+      "last_seen_at": "2026-12-25T10:17:17.431Z"
     },
     {
       "id": "222",
@@ -19433,9 +19433,9 @@
         "attachments": [],
         "source_name": "Koletova hornická hudba",
         "detail_error": null,
-        "detail_fetched_at": "2026-12-24T20:17:12.548Z"
+        "detail_fetched_at": "2026-12-25T10:17:13.758Z"
       },
-      "last_seen_at": "2026-12-24T20:17:12.548Z"
+      "last_seen_at": "2026-12-25T10:17:13.758Z"
     },
     {
       "id": "3503",
@@ -19470,9 +19470,9 @@
         "source_name": "Městský rozhlas",
         "detail_error": null,
         "broadcast_date": "2026-10-01",
-        "detail_fetched_at": "2026-12-24T20:17:44.133Z"
+        "detail_fetched_at": "2026-12-25T10:17:44.665Z"
       },
-      "last_seen_at": "2026-12-24T20:17:44.133Z"
+      "last_seen_at": "2026-12-25T10:17:44.665Z"
     },
     {
       "id": "848",
@@ -19550,9 +19550,9 @@
         "attachments": [],
         "source_name": "TŠ Bonifác",
         "detail_error": null,
-        "detail_fetched_at": "2026-12-24T20:17:12.856Z"
+        "detail_fetched_at": "2026-12-25T10:17:13.838Z"
       },
-      "last_seen_at": "2026-12-24T20:17:12.856Z"
+      "last_seen_at": "2026-12-25T10:17:13.838Z"
     },
     {
       "id": "36",
@@ -19672,10 +19672,10 @@
         "source_name": "TJ Baník – fotbal",
         "detail_error": null,
         "original_credit": "Vytvořeno: 27.09.2026 12:20 | Autor: petrlnenicka",
-        "detail_fetched_at": "2026-12-24T20:17:16.503Z",
+        "detail_fetched_at": "2026-12-25T10:17:17.431Z",
         "football_category": "Galerie"
       },
-      "last_seen_at": "2026-12-24T20:17:16.503Z"
+      "last_seen_at": "2026-12-25T10:17:17.431Z"
     },
     {
       "id": "4267",
@@ -19754,10 +19754,10 @@
         "source_name": "TJ Baník – fotbal",
         "detail_error": null,
         "original_credit": "Vytvořeno: 27.09.2026 19:29 | Autor: admin",
-        "detail_fetched_at": "2026-12-24T20:17:16.503Z",
+        "detail_fetched_at": "2026-12-25T10:17:17.431Z",
         "football_category": "Galerie"
       },
-      "last_seen_at": "2026-12-24T20:17:16.503Z"
+      "last_seen_at": "2026-12-25T10:17:17.431Z"
     },
     {
       "id": "849",
@@ -19813,9 +19813,9 @@
         "attachments": [],
         "source_name": "TŠ Bonifác",
         "detail_error": null,
-        "detail_fetched_at": "2026-12-24T20:17:12.856Z"
+        "detail_fetched_at": "2026-12-25T10:17:13.838Z"
       },
-      "last_seen_at": "2026-12-24T20:17:12.856Z"
+      "last_seen_at": "2026-12-25T10:17:13.838Z"
     },
     {
       "id": "3504",
@@ -19860,9 +19860,9 @@
         "source_name": "Městský rozhlas",
         "detail_error": null,
         "broadcast_date": "2026-09-24",
-        "detail_fetched_at": "2026-12-24T20:17:44.133Z"
+        "detail_fetched_at": "2026-12-25T10:17:44.665Z"
       },
-      "last_seen_at": "2026-12-24T20:17:44.133Z"
+      "last_seen_at": "2026-12-25T10:17:44.665Z"
     },
     {
       "id": "260",
@@ -20533,9 +20533,9 @@
         "attachments": [],
         "source_name": "Skaut – Permoník",
         "detail_error": null,
-        "detail_fetched_at": "2026-12-24T20:17:12.357Z"
+        "detail_fetched_at": "2026-12-25T10:17:13.366Z"
       },
-      "last_seen_at": "2026-12-24T20:17:12.357Z"
+      "last_seen_at": "2026-12-25T10:17:13.366Z"
     },
     {
       "id": "3505",
@@ -20570,9 +20570,9 @@
         "source_name": "Městský rozhlas",
         "detail_error": null,
         "broadcast_date": "2026-09-17",
-        "detail_fetched_at": "2026-12-24T20:17:44.133Z"
+        "detail_fetched_at": "2026-12-25T10:17:44.665Z"
       },
-      "last_seen_at": "2026-12-24T20:17:44.133Z"
+      "last_seen_at": "2026-12-25T10:17:44.665Z"
     },
     {
       "id": "224",
@@ -20603,9 +20603,9 @@
         "attachments": [],
         "source_name": "Skaut – Permoník",
         "detail_error": null,
-        "detail_fetched_at": "2026-12-24T20:17:12.357Z"
+        "detail_fetched_at": "2026-12-25T10:17:13.366Z"
       },
-      "last_seen_at": "2026-12-24T20:17:12.357Z"
+      "last_seen_at": "2026-12-25T10:17:13.366Z"
     },
     {
       "id": "4269",
@@ -20684,10 +20684,10 @@
         "source_name": "TJ Baník – fotbal",
         "detail_error": null,
         "original_credit": "Vytvořeno: 15.09.2026 6:50 | Autor: petrlnenicka",
-        "detail_fetched_at": "2026-12-24T20:17:16.503Z",
+        "detail_fetched_at": "2026-12-25T10:17:17.431Z",
         "football_category": "Galerie"
       },
-      "last_seen_at": "2026-12-24T20:17:16.503Z"
+      "last_seen_at": "2026-12-25T10:17:17.431Z"
     },
     {
       "id": "5",
@@ -20749,9 +20749,9 @@
         "source_name": "Městský rozhlas",
         "detail_error": null,
         "broadcast_date": "2026-09-10",
-        "detail_fetched_at": "2026-12-24T20:17:44.133Z"
+        "detail_fetched_at": "2026-12-25T10:17:44.665Z"
       },
-      "last_seen_at": "2026-12-24T20:17:44.133Z"
+      "last_seen_at": "2026-12-25T10:17:44.665Z"
     },
     {
       "id": "225",
@@ -20835,7 +20835,7 @@
         "detail_error": "Error: Chybí obsah spolkové zprávy",
         "detail_fetched_at": "2026-12-24T15:17:14.950Z"
       },
-      "last_seen_at": "2026-12-24T20:17:20.959Z"
+      "last_seen_at": "2026-12-25T10:17:21.887Z"
     },
     {
       "id": "230",
@@ -20866,7 +20866,7 @@
         "detail_error": "Error: Chybí obsah spolkové zprávy",
         "detail_fetched_at": "2026-12-24T15:17:14.950Z"
       },
-      "last_seen_at": "2026-12-24T20:17:20.959Z"
+      "last_seen_at": "2026-12-25T10:17:21.887Z"
     },
     {
       "id": "6",
@@ -21017,9 +21017,9 @@
         "attachments": [],
         "source_name": "TŠ Bonifác",
         "detail_error": null,
-        "detail_fetched_at": "2026-12-24T20:17:12.856Z"
+        "detail_fetched_at": "2026-12-25T10:17:13.838Z"
       },
-      "last_seen_at": "2026-12-24T20:17:12.856Z"
+      "last_seen_at": "2026-12-25T10:17:13.838Z"
     },
     {
       "id": "7",
@@ -21540,9 +21540,9 @@
         "source_name": "Městský rozhlas",
         "detail_error": null,
         "broadcast_date": "2026-06-26",
-        "detail_fetched_at": "2026-12-24T20:17:44.133Z"
+        "detail_fetched_at": "2026-12-25T10:17:44.665Z"
       },
-      "last_seen_at": "2026-12-24T20:17:44.133Z"
+      "last_seen_at": "2026-12-25T10:17:44.665Z"
     },
     {
       "id": "29",
@@ -21629,10 +21629,10 @@
         "source_name": "VAK Rtyně",
         "detail_error": null,
         "inline_notice": true,
-        "detail_fetched_at": "2026-12-24T20:17:04.313Z",
+        "detail_fetched_at": "2026-12-25T10:17:06.315Z",
         "notice_needs_review": true
       },
-      "last_seen_at": "2026-12-24T20:17:04.313Z"
+      "last_seen_at": "2026-12-25T10:17:06.315Z"
     },
     {
       "id": "14181",
@@ -21684,10 +21684,10 @@
         "source_name": "VAK Rtyně",
         "detail_error": null,
         "inline_notice": true,
-        "detail_fetched_at": "2026-12-24T20:17:04.313Z",
+        "detail_fetched_at": "2026-12-25T10:17:06.315Z",
         "notice_needs_review": true
       },
-      "last_seen_at": "2026-12-24T20:17:04.313Z"
+      "last_seen_at": "2026-12-25T10:17:06.315Z"
     },
     {
       "id": "30",
@@ -21752,9 +21752,9 @@
         "source_name": "Městský rozhlas",
         "detail_error": null,
         "broadcast_date": "2026-06-04",
-        "detail_fetched_at": "2026-12-24T20:17:44.133Z"
+        "detail_fetched_at": "2026-12-25T10:17:44.665Z"
       },
-      "last_seen_at": "2026-12-24T20:17:44.133Z"
+      "last_seen_at": "2026-12-25T10:17:44.665Z"
     },
     {
       "id": "667",
@@ -21884,10 +21884,10 @@
         "source_name": "TJ Baník – fotbal",
         "detail_error": null,
         "original_credit": "Publikováno: 2. června 2026 | Autor: admin",
-        "detail_fetched_at": "2026-12-24T20:17:16.503Z",
+        "detail_fetched_at": "2026-12-25T10:17:17.431Z",
         "football_category": "Muži A"
       },
-      "last_seen_at": "2026-12-24T20:17:16.503Z"
+      "last_seen_at": "2026-12-25T10:17:17.431Z"
     },
     {
       "id": "3509",
@@ -21932,9 +21932,9 @@
         "source_name": "Městský rozhlas",
         "detail_error": null,
         "broadcast_date": "2026-05-28",
-        "detail_fetched_at": "2026-12-24T20:17:44.133Z"
+        "detail_fetched_at": "2026-12-25T10:17:44.665Z"
       },
-      "last_seen_at": "2026-12-24T20:17:44.133Z"
+      "last_seen_at": "2026-12-25T10:17:44.665Z"
     },
     {
       "id": "851",
@@ -22010,9 +22010,9 @@
         "attachments": [],
         "source_name": "TŠ Bonifác",
         "detail_error": null,
-        "detail_fetched_at": "2026-12-24T20:17:12.856Z"
+        "detail_fetched_at": "2026-12-25T10:17:13.838Z"
       },
-      "last_seen_at": "2026-12-24T20:17:12.856Z"
+      "last_seen_at": "2026-12-25T10:17:13.838Z"
     },
     {
       "id": "3510",
@@ -22047,9 +22047,9 @@
         "source_name": "Městský rozhlas",
         "detail_error": null,
         "broadcast_date": "2026-05-21",
-        "detail_fetched_at": "2026-12-24T20:17:44.133Z"
+        "detail_fetched_at": "2026-12-25T10:17:44.665Z"
       },
-      "last_seen_at": "2026-12-24T20:17:44.133Z"
+      "last_seen_at": "2026-12-25T10:17:44.665Z"
     },
     {
       "id": "668",
@@ -22110,9 +22110,9 @@
         "source_name": "Městský rozhlas",
         "detail_error": null,
         "broadcast_date": "2026-05-07",
-        "detail_fetched_at": "2026-12-24T20:17:44.133Z"
+        "detail_fetched_at": "2026-12-25T10:17:44.665Z"
       },
-      "last_seen_at": "2026-12-24T20:17:44.133Z"
+      "last_seen_at": "2026-12-25T10:17:44.665Z"
     },
     {
       "id": "852",
@@ -22205,9 +22205,9 @@
         "attachments": [],
         "source_name": "TŠ Bonifác",
         "detail_error": null,
-        "detail_fetched_at": "2026-12-24T20:17:12.856Z"
+        "detail_fetched_at": "2026-12-25T10:17:13.838Z"
       },
-      "last_seen_at": "2026-12-24T20:17:12.856Z"
+      "last_seen_at": "2026-12-25T10:17:13.838Z"
     },
     {
       "id": "853",
@@ -22326,7 +22326,7 @@
         "detail_error": "Error: Chybí obsah spolkové zprávy",
         "detail_fetched_at": "2026-12-24T15:17:14.950Z"
       },
-      "last_seen_at": "2026-12-24T20:17:20.959Z"
+      "last_seen_at": "2026-12-25T10:17:21.887Z"
     },
     {
       "id": "3512",
@@ -22356,9 +22356,9 @@
         "source_name": "Městský rozhlas",
         "detail_error": null,
         "broadcast_date": "2026-04-30",
-        "detail_fetched_at": "2026-12-24T20:17:44.133Z"
+        "detail_fetched_at": "2026-12-25T10:17:44.665Z"
       },
-      "last_seen_at": "2026-12-24T20:17:44.133Z"
+      "last_seen_at": "2026-12-25T10:17:44.665Z"
     },
     {
       "id": "854",
@@ -22487,9 +22487,9 @@
         "source_name": "Městský rozhlas",
         "detail_error": null,
         "broadcast_date": "2026-04-23",
-        "detail_fetched_at": "2026-12-24T20:17:44.133Z"
+        "detail_fetched_at": "2026-12-25T10:17:44.665Z"
       },
-      "last_seen_at": "2026-12-24T20:17:44.133Z"
+      "last_seen_at": "2026-12-25T10:17:44.665Z"
     },
     {
       "id": "3514",
@@ -22519,9 +22519,9 @@
         "source_name": "Městský rozhlas",
         "detail_error": null,
         "broadcast_date": "2026-04-20",
-        "detail_fetched_at": "2026-12-24T20:17:44.133Z"
+        "detail_fetched_at": "2026-12-25T10:17:44.665Z"
       },
-      "last_seen_at": "2026-12-24T20:17:44.133Z"
+      "last_seen_at": "2026-12-25T10:17:44.665Z"
     },
     {
       "id": "3515",
@@ -22551,9 +22551,9 @@
         "source_name": "Městský rozhlas",
         "detail_error": null,
         "broadcast_date": "2026-04-16",
-        "detail_fetched_at": "2026-12-24T20:17:44.133Z"
+        "detail_fetched_at": "2026-12-25T10:17:44.665Z"
       },
-      "last_seen_at": "2026-12-24T20:17:44.133Z"
+      "last_seen_at": "2026-12-25T10:17:44.665Z"
     },
     {
       "id": "1073",
@@ -22607,9 +22607,9 @@
         "attachments": [],
         "source_name": "Koletova hornická hudba",
         "detail_error": null,
-        "detail_fetched_at": "2026-12-24T20:17:12.548Z"
+        "detail_fetched_at": "2026-12-25T10:17:13.758Z"
       },
-      "last_seen_at": "2026-12-24T20:17:12.548Z"
+      "last_seen_at": "2026-12-25T10:17:13.758Z"
     },
     {
       "id": "3516",
@@ -22639,9 +22639,9 @@
         "source_name": "Městský rozhlas",
         "detail_error": null,
         "broadcast_date": "2026-04-09",
-        "detail_fetched_at": "2026-12-24T20:17:44.133Z"
+        "detail_fetched_at": "2026-12-25T10:17:44.665Z"
       },
-      "last_seen_at": "2026-12-24T20:17:44.133Z"
+      "last_seen_at": "2026-12-25T10:17:44.665Z"
     },
     {
       "id": "3517",
@@ -22671,9 +22671,9 @@
         "source_name": "Městský rozhlas",
         "detail_error": null,
         "broadcast_date": "2026-04-02",
-        "detail_fetched_at": "2026-12-24T20:17:44.133Z"
+        "detail_fetched_at": "2026-12-25T10:17:44.665Z"
       },
-      "last_seen_at": "2026-12-24T20:17:44.133Z"
+      "last_seen_at": "2026-12-25T10:17:44.665Z"
     },
     {
       "id": "3518",
@@ -22703,9 +22703,9 @@
         "source_name": "Městský rozhlas",
         "detail_error": null,
         "broadcast_date": "2026-03-26",
-        "detail_fetched_at": "2026-12-24T20:17:44.133Z"
+        "detail_fetched_at": "2026-12-25T10:17:44.665Z"
       },
-      "last_seen_at": "2026-12-24T20:17:44.133Z"
+      "last_seen_at": "2026-12-25T10:17:44.665Z"
     },
     {
       "id": "3519",
@@ -22847,9 +22847,9 @@
         "attachments": [],
         "source_name": "Orel Rtyně",
         "detail_error": null,
-        "detail_fetched_at": "2026-12-24T20:17:20.959Z"
+        "detail_fetched_at": "2026-12-25T10:17:21.887Z"
       },
-      "last_seen_at": "2026-12-24T20:17:20.959Z"
+      "last_seen_at": "2026-12-25T10:17:21.887Z"
     },
     {
       "id": "3520",
@@ -23097,8 +23097,8 @@
       "source_key": "ballare",
       "source_url": "https://ballare.cz/feed/",
       "status": "ok",
-      "checked_at": "2026-12-24T20:17:13.188Z",
-      "last_success_at": "2026-12-24T20:17:13.188Z",
+      "checked_at": "2026-12-25T10:17:14.116Z",
+      "last_success_at": "2026-12-25T10:17:14.116Z",
       "last_error": null,
       "item_count": 1,
       "name": "TS Ballare",
@@ -23110,8 +23110,8 @@
       "source_key": "banik",
       "source_url": "https://banikrtyne.cz/clanky/vse",
       "status": "ok",
-      "checked_at": "2026-12-24T20:17:16.503Z",
-      "last_success_at": "2026-12-24T20:17:16.503Z",
+      "checked_at": "2026-12-25T10:17:17.431Z",
+      "last_success_at": "2026-12-25T10:17:17.431Z",
       "last_error": null,
       "item_count": 12,
       "name": "TJ Baník – fotbal",
@@ -23123,8 +23123,8 @@
       "source_key": "bonifac",
       "source_url": "https://www.bonifac.eu/feed/",
       "status": "ok",
-      "checked_at": "2026-12-24T20:17:12.856Z",
-      "last_success_at": "2026-12-24T20:17:12.856Z",
+      "checked_at": "2026-12-25T10:17:13.838Z",
+      "last_success_at": "2026-12-25T10:17:13.838Z",
       "last_error": null,
       "item_count": 10,
       "name": "TŠ Bonifác",
@@ -23136,8 +23136,8 @@
       "source_key": "calendar",
       "source_url": "https://www.rtyne.cz/kalendar-udalosti",
       "status": "ok",
-      "checked_at": "2026-12-24T20:17:13.940Z",
-      "last_success_at": "2026-12-24T20:17:13.940Z",
+      "checked_at": "2026-12-25T10:17:15.097Z",
+      "last_success_at": "2026-12-25T10:17:15.097Z",
       "last_error": null,
       "item_count": 2,
       "name": "Kalendář města",
@@ -23149,8 +23149,8 @@
       "source_key": "city",
       "source_url": "https://www.rtyne.cz/",
       "status": "ok",
-      "checked_at": "2026-12-24T20:17:10.739Z",
-      "last_success_at": "2026-12-24T20:17:10.739Z",
+      "checked_at": "2026-12-25T10:17:11.772Z",
+      "last_success_at": "2026-12-25T10:17:11.772Z",
       "last_error": null,
       "item_count": 14,
       "name": "Město Rtyně",
@@ -23162,8 +23162,8 @@
       "source_key": "clubs",
       "source_url": "https://www.rtyne.cz/spolky-a-sdruzeni",
       "status": "ok",
-      "checked_at": "2026-12-24T20:17:14.373Z",
-      "last_success_at": "2026-12-24T20:17:14.373Z",
+      "checked_at": "2026-12-25T10:17:15.627Z",
+      "last_success_at": "2026-12-25T10:17:15.627Z",
       "last_error": null,
       "item_count": 14,
       "name": "Spolky a sportovní oddíly",
@@ -23175,8 +23175,8 @@
       "source_key": "contemporary",
       "source_url": "https://contemporary.cz/cs/",
       "status": "ok",
-      "checked_at": "2026-12-24T20:17:12.044Z",
-      "last_success_at": "2026-12-24T20:17:12.044Z",
+      "checked_at": "2026-12-25T10:17:13.084Z",
+      "last_success_at": "2026-12-25T10:17:13.084Z",
       "last_error": null,
       "item_count": 0,
       "name": "Contemporary Region",
@@ -23200,8 +23200,8 @@
       "source_key": "florbal",
       "source_url": "https://www.fbcorelrtyne.cz/",
       "status": "ok",
-      "checked_at": "2026-12-24T20:17:20.643Z",
-      "last_success_at": "2026-12-24T20:17:20.643Z",
+      "checked_at": "2026-12-25T10:17:22.540Z",
+      "last_success_at": "2026-12-25T10:17:22.540Z",
       "last_error": null,
       "item_count": 39,
       "name": "FBC Orel Rtyně",
@@ -23213,8 +23213,8 @@
       "source_key": "garden",
       "source_url": "https://www.zahradkari.cz/zo/rtyne/",
       "status": "ok",
-      "checked_at": "2026-12-24T20:17:11.300Z",
-      "last_success_at": "2026-12-24T20:17:11.300Z",
+      "checked_at": "2026-12-25T10:17:12.347Z",
+      "last_success_at": "2026-12-25T10:17:12.347Z",
       "last_error": null,
       "item_count": 0,
       "name": "ČZS Rtyně",
@@ -23226,7 +23226,7 @@
       "source_key": "hasici",
       "source_url": "https://www.facebook.com/sdhrtyne",
       "status": "pending",
-      "checked_at": "2026-12-24T20:17:10.838Z",
+      "checked_at": "2026-12-25T10:17:11.878Z",
       "last_success_at": null,
       "last_error": null,
       "item_count": 0,
@@ -23239,10 +23239,10 @@
       "source_key": "koletovka",
       "source_url": "https://koletovka.cz/wp-json/wp/v2/posts?per_page=5",
       "status": "ok",
-      "checked_at": "2026-12-24T20:17:12.548Z",
-      "last_success_at": "2026-12-24T20:17:12.548Z",
+      "checked_at": "2026-12-25T10:17:13.758Z",
+      "last_success_at": "2026-12-25T10:17:13.758Z",
       "last_error": null,
-      "item_count": 6,
+      "item_count": 5,
       "name": "Koletova hornická hudba",
       "mode": "automatic",
       "community": true,
@@ -23252,8 +23252,8 @@
       "source_key": "library",
       "source_url": "https://www.mkrtyne.cz/akce.html",
       "status": "ok",
-      "checked_at": "2026-12-24T20:17:11.802Z",
-      "last_success_at": "2026-12-24T20:17:11.802Z",
+      "checked_at": "2026-12-25T10:17:12.793Z",
+      "last_success_at": "2026-12-25T10:17:12.793Z",
       "last_error": null,
       "item_count": 15,
       "name": "Městská knihovna",
@@ -23265,8 +23265,8 @@
       "source_key": "museum",
       "source_url": "https://www.muzeumrtyne.cz/akce",
       "status": "ok",
-      "checked_at": "2026-12-24T20:17:11.759Z",
-      "last_success_at": "2026-12-24T20:17:11.759Z",
+      "checked_at": "2026-12-25T10:17:12.680Z",
+      "last_success_at": "2026-12-25T10:17:12.680Z",
       "last_error": null,
       "item_count": 1,
       "name": "Muzeum a infocentrum",
@@ -23278,8 +23278,8 @@
       "source_key": "odolov",
       "source_url": "https://pechotni-srub-t-s-26.webnode.cz/rss/all.xml",
       "status": "ok",
-      "checked_at": "2026-12-24T20:17:13.316Z",
-      "last_success_at": "2026-12-24T20:17:13.316Z",
+      "checked_at": "2026-12-25T10:17:14.361Z",
+      "last_success_at": "2026-12-25T10:17:14.361Z",
       "last_error": null,
       "item_count": 11,
       "name": "KVH Odolov",
@@ -23291,8 +23291,8 @@
       "source_key": "orel",
       "source_url": "https://www.orelrtyne.cz/feed/",
       "status": "error",
-      "checked_at": "2026-12-24T20:17:20.959Z",
-      "last_success_at": "2026-12-24T20:17:20.959Z",
+      "checked_at": "2026-12-25T10:17:21.887Z",
+      "last_success_at": "2026-12-25T10:17:21.887Z",
       "last_error": "Nenačtené detaily: 5",
       "item_count": 12,
       "name": "Orel Rtyně",
@@ -23304,8 +23304,8 @@
       "source_key": "preschool",
       "source_url": "https://www.msrtyne.cz/aktuality/",
       "status": "ok",
-      "checked_at": "2026-12-24T20:17:02.486Z",
-      "last_success_at": "2026-12-24T20:17:02.486Z",
+      "checked_at": "2026-12-25T10:17:04.863Z",
+      "last_success_at": "2026-12-25T10:17:04.863Z",
       "last_error": null,
       "item_count": 8,
       "name": "MŠ Rtyně",
@@ -23317,8 +23317,8 @@
       "source_key": "preschool_menu",
       "source_url": "https://www.msrtyne.cz/",
       "status": "ok",
-      "checked_at": "2026-12-24T20:17:11.448Z",
-      "last_success_at": "2026-12-24T20:17:11.448Z",
+      "checked_at": "2026-12-25T10:17:12.908Z",
+      "last_success_at": "2026-12-25T10:17:12.908Z",
       "last_error": null,
       "item_count": 1,
       "name": "Jídelníček MŠ",
@@ -23330,8 +23330,8 @@
       "source_key": "radio",
       "source_url": "https://www.rtyne.cz/mestsky-rozhlas",
       "status": "ok",
-      "checked_at": "2026-12-24T20:17:44.133Z",
-      "last_success_at": "2026-12-24T20:17:44.133Z",
+      "checked_at": "2026-12-25T10:17:44.665Z",
+      "last_success_at": "2026-12-25T10:17:44.665Z",
       "last_error": null,
       "item_count": 25,
       "name": "Městský rozhlas",
@@ -23343,8 +23343,8 @@
       "source_key": "region_kjh",
       "source_url": "https://www.kjh.cz/cs/akce/index",
       "status": "ok",
-      "checked_at": "2026-12-24T20:17:11.616Z",
-      "last_success_at": "2026-12-24T20:17:11.616Z",
+      "checked_at": "2026-12-25T10:17:12.332Z",
+      "last_success_at": "2026-12-25T10:17:12.332Z",
       "last_error": null,
       "item_count": 7,
       "name": "KJH – akce v okolí",
@@ -23356,8 +23356,8 @@
       "source_key": "region_klad",
       "source_url": "https://kladskepomezi.cz/kalendar-akci",
       "status": "ok",
-      "checked_at": "2026-12-24T20:17:11.184Z",
-      "last_success_at": "2026-12-24T20:17:11.184Z",
+      "checked_at": "2026-12-25T10:17:12.170Z",
+      "last_success_at": "2026-12-25T10:17:12.170Z",
       "last_error": null,
       "item_count": 3,
       "name": "Kladské pomezí – akce v okolí",
@@ -23369,8 +23369,8 @@
       "source_key": "school",
       "source_url": "https://www.zsrtyne.cz/pro-verejnost/aktuality",
       "status": "ok",
-      "checked_at": "2026-12-24T20:17:03.491Z",
-      "last_success_at": "2026-12-24T20:17:03.491Z",
+      "checked_at": "2026-12-25T10:17:04.864Z",
+      "last_success_at": "2026-12-25T10:17:04.864Z",
       "last_error": null,
       "item_count": 8,
       "name": "ZŠ a ZUŠ Rtyně",
@@ -23382,8 +23382,8 @@
       "source_key": "scouts",
       "source_url": "https://skaut-rtyne.skauting.cz/feed/",
       "status": "ok",
-      "checked_at": "2026-12-24T20:17:12.357Z",
-      "last_success_at": "2026-12-24T20:17:12.357Z",
+      "checked_at": "2026-12-25T10:17:13.366Z",
+      "last_success_at": "2026-12-25T10:17:13.366Z",
       "last_error": null,
       "item_count": 12,
       "name": "Skaut – Permoník",
@@ -23395,8 +23395,8 @@
       "source_key": "services",
       "source_url": "https://www.rtyne.cz/svoz-odpadu-a-odpadove-hospodarstvi",
       "status": "ok",
-      "checked_at": "2026-12-24T20:18:17.009Z",
-      "last_success_at": "2026-12-24T20:18:17.009Z",
+      "checked_at": "2026-12-25T10:18:17.863Z",
+      "last_success_at": "2026-12-25T10:18:17.863Z",
       "last_error": null,
       "item_count": 10,
       "name": "Praktické informace města",
@@ -23408,8 +23408,8 @@
       "source_key": "sms_areal",
       "source_url": "https://www.smsticket.cz/mista/4699-prirodni-areal-rtyne-v-podkrkonosi",
       "status": "ok",
-      "checked_at": "2026-12-24T20:17:11.928Z",
-      "last_success_at": "2026-12-24T20:17:11.928Z",
+      "checked_at": "2026-12-25T10:17:12.527Z",
+      "last_success_at": "2026-12-25T10:17:12.527Z",
       "last_error": null,
       "item_count": 2,
       "name": "SMS ticket – Přírodní areál",
@@ -23421,8 +23421,8 @@
       "source_key": "sms_orlovna",
       "source_url": "https://www.smsticket.cz/mista/4478-sportovni-hala-orlovna-rtyne-v-podkrkonosi",
       "status": "ok",
-      "checked_at": "2026-12-24T20:17:11.584Z",
-      "last_success_at": "2026-12-24T20:17:11.584Z",
+      "checked_at": "2026-12-25T10:17:12.486Z",
+      "last_success_at": "2026-12-25T10:17:12.486Z",
       "last_error": null,
       "item_count": 2,
       "name": "SMS ticket – Orlovna",
@@ -23434,8 +23434,8 @@
       "source_key": "sokol",
       "source_url": "https://www.sokol.eu/sokolovna/tj-sokol-rtyne-v-podkrkonosi",
       "status": "ok",
-      "checked_at": "2026-12-24T20:17:11.076Z",
-      "last_success_at": "2026-12-24T20:17:11.076Z",
+      "checked_at": "2026-12-25T10:17:12.069Z",
+      "last_success_at": "2026-12-25T10:17:12.069Z",
       "last_error": null,
       "item_count": 0,
       "name": "T. J. Sokol Rtyně",
@@ -23447,8 +23447,8 @@
       "source_key": "vizmburk",
       "source_url": "https://www.vizmburk.cz/",
       "status": "ok",
-      "checked_at": "2026-12-24T20:17:12.704Z",
-      "last_success_at": "2026-12-24T20:17:12.704Z",
+      "checked_at": "2026-12-25T10:17:13.749Z",
+      "last_success_at": "2026-12-25T10:17:13.749Z",
       "last_error": null,
       "item_count": 5,
       "name": "Hrad Vízmburk",
@@ -23460,8 +23460,8 @@
       "source_key": "volejbal",
       "source_url": "https://volejbal-rtyne.estranky.cz/clanky/clanky/",
       "status": "ok",
-      "checked_at": "2026-12-24T20:17:13.158Z",
-      "last_success_at": "2026-12-24T20:17:13.158Z",
+      "checked_at": "2026-12-25T10:17:12.805Z",
+      "last_success_at": "2026-12-25T10:17:12.805Z",
       "last_error": null,
       "item_count": 5,
       "name": "TJ Baník – volejbal",
@@ -23473,8 +23473,8 @@
       "source_key": "water",
       "source_url": "https://www.vakrtyne.cz/havarie-a-odstavky",
       "status": "ok",
-      "checked_at": "2026-12-24T20:17:04.313Z",
-      "last_success_at": "2026-12-24T20:17:04.313Z",
+      "checked_at": "2026-12-25T10:17:06.315Z",
+      "last_success_at": "2026-12-25T10:17:06.315Z",
       "last_error": null,
       "item_count": 10,
       "name": "VAK Rtyně",
@@ -23483,5 +23483,5 @@
       "news_note": null
     }
   ],
-  "generated_at": "2026-12-24T20:55:14.586Z"
+  "generated_at": "2026-12-25T12:41:47.415Z"
 }
